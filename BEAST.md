@@ -3,7 +3,7 @@
 * Ivan Ristic: Mitigating the BEAST attack on TLS http://blog.ivanristic.com/2011/10/mitigating-the-beast-attack-on-tls.html
 * According to SSL Pulse stats from April 2012, 74% of the popular web sites are vulnerable to BEAST
 
-## Browser mitigation
+## Mitigation
 
 * Chrome and BEAST http://www.imperialviolet.org/2011/09/23/chromeandbeast.html
 * BEAST followup http://www.imperialviolet.org/2012/01/15/beastfollowup.html
