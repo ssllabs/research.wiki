@@ -10,8 +10,8 @@ SSL Labs requires the following in order to consider an SSL site PCI compliant:
   * Cipher of 128 bits or stronger
   * DH parameters 1024+ bits
   * Export sites are not allowed
-  * Anonymoys key exchange suites are not allowed
+  * Anonymous key exchange suites are not allowed
 
-We are also looking into requireing the following:
+We are also looking into requiring the following:
 * BEAST mitigated
 * Secure renegotiation supported
