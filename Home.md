@@ -2,7 +2,7 @@ This wiki is where we intend to keep various small and big bits of information r
 
 If you are interested in contributing to this wiki, we will be happy to give you access.
 
-* [[TLS Compression||TLS Compression]]
+* [[TLS Compression|TLS Compression]]
 * [[BEAST|BEAST]]
 * [[PCI SSL Requirements|PCI SSL Requirements]]
 * [[Passive SSL client fingerprinting|Passive SSL client fingerprinting]]
