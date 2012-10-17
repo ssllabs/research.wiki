@@ -1,4 +1,4 @@
-Extended Validation (EV) certificates are a special class of certificates that to off-line identities e.g., legal entities). Fore more information, go to the [CA/B Forum's web site](https://www.cabforum.org/).
+Extended Validation (EV) certificates are a special class of certificates that to off-line identities e.g., legal entities). Fore more information, go to the [CA/Browser Forum's web site](https://www.cabforum.org/).
 
 ## Browsers' EV OIDs
 
