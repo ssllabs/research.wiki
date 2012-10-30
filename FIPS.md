@@ -1,38 +1,39 @@
 Sources:
-1. [Cipher Suites in Schannel](http://msdn.microsoft.com/en-us/library/windows/desktop/aa374757%28v=vs.85%29.aspx)
-2. [FIPS 140 Compliant Mode for SunJSSE](http://docs.oracle.com/javase/7/docs/technotes/guides/security/jsse/FIPS.html)
+ 1. [FIPS 140 Compliant Mode for SunJSSE](http://docs.oracle.com/javase/7/docs/technotes/guides/security/jsse/FIPS.html)
+ 2. [Cipher Suites in Schannel](http://msdn.microsoft.com/en-us/library/windows/desktop/aa374757%28v=vs.85%29.aspx)
+
 
 The following suites are considered to be FIPS compliant by the SSL Labs assessment code:
-* 0x0a
+* 0x0a - SSL_RSA_WITH_3DES_EDE_CBC_SHA [1]
 * 0x13
-* 0x16
-* 0x2f
-* 0x32
-* 0x33
-* 0x35,
-* 0x38
-* 0x39
+* 0x16 - SSL_DHE_RSA_WITH_3DES_EDE_CBC_SHA [1]
+* 0x2f - TLS_RSA_WITH_AES_128_CBC_SHA [1]
+* 0x32 - TLS_DHE_DSS_WITH_AES_128_CBC_SHA [1]
+* 0x33 - TLS_DHE_RSA_WITH_AES_128_CBC_SHA [1]
+* 0x35 - TLS_RSA_WITH_AES_256_CBC_SHA [1]
+* 0x38 - TLS_DHE_DSS_WITH_AES_256_CBC_SHA [1]
+* 0x39 - TLS_DHE_RSA_WITH_AES_256_CBC_SHA [1]
 * 0x3c
 * 0x3d
 * 0x3e
 * 0x3f
 * 0x40
 * 0x6a
-* 0xc003
-* 0xc004
-* 0xc005
-* 0xc008
-* 0xc009
-* 0xc00a
-* 0xc00d
-* 0xc00e
-* 0xc00f
-* 0xc012
-* 0xc013
-* 0xc014
-* 0xc017
-* 0xc018
-* 0xc019
+* 0xc003 - TLS_ECDH_ECDSA_WITH_3DES_EDE_CBC_SHA [1]
+* 0xc004 - TLS_ECDH_ECDSA_WITH_AES_128_CBC_SHA [1]
+* 0xc005 - TLS_ECDH_ECDSA_WITH_AES_256_CBC_SHA [1]
+* 0xc008 - TLS_ECDHE_ECDSA_WITH_3DES_EDE_CBC_SHA [1]
+* 0xc009 - TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA [1]
+* 0xc00a - TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA [1]
+* 0xc00d - TLS_ECDH_RSA_WITH_3DES_EDE_CBC_SHA [1]
+* 0xc00e - TLS_ECDH_RSA_WITH_AES_128_CBC_SHA [1]
+* 0xc00f - TLS_ECDH_RSA_WITH_AES_256_CBC_SHA [1]
+* 0xc012 - TLS_ECDHE_RSA_WITH_3DES_EDE_CBC_SHA [1]
+* 0xc013 - TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA [1]
+* 0xc014 - TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA [1]
+* 0xc017 - TLS_ECDH_anon_WITH_3DES_EDE_CBC_SHA [1]
+* 0xc018 - TLS_ECDH_anon_WITH_AES_128_CBC_SHA [1]
+* 0xc019 - TLS_ECDH_anon_WITH_AES_256_CBC_SHA [1]
 * 0xc023
 * 0xc024
 * 0xc027
