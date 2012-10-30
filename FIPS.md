@@ -1,7 +1,7 @@
 Sources:
  1. [FIPS 140 Compliant Mode for SunJSSE](http://docs.oracle.com/javase/7/docs/technotes/guides/security/jsse/FIPS.html)
  2. [Cipher Suites in Schannel](http://msdn.microsoft.com/en-us/library/windows/desktop/aa374757%28v=vs.85%29.aspx)
-3. NIST Special Publication 800-57: Recommendation for Key Management: Part 3: Application-Specific Key Management Guidance (Tables 4.1, 4.2, 4.3, and 4.4)
+ 3. NIST Special Publication 800-57: Recommendation for Key Management: Part 3: Application-Specific Key Management Guidance (Tables 4.1, 4.2, 4.3, and 4.4)
 
 The following suites are considered to be FIPS compliant by the SSL Labs assessment code:
 * 0x0a - TLS_RSA_WITH_3DES_EDE_CBC_SHA [1, 2]
