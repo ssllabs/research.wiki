@@ -1,6 +1,6 @@
 Sources:
-* [Cipher Suites in Schannel](http://msdn.microsoft.com/en-us/library/windows/desktop/aa374757%28v=vs.85%29.aspx)
-* [FIPS 140 Compliant Mode for SunJSSE](http://docs.oracle.com/javase/7/docs/technotes/guides/security/jsse/FIPS.html)
+1. [Cipher Suites in Schannel](http://msdn.microsoft.com/en-us/library/windows/desktop/aa374757%28v=vs.85%29.aspx)
+2. [FIPS 140 Compliant Mode for SunJSSE](http://docs.oracle.com/javase/7/docs/technotes/guides/security/jsse/FIPS.html)
 
 The following suites are considered to be FIPS compliant by the SSL Labs assessment code:
 * 0x0a
