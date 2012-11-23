@@ -12,6 +12,7 @@ SSL Labs requires the following in order to consider an SSL site PCI compliant:
   * Export suites are not allowed
   * Anonymous key exchange suites are not allowed
 
-We are also looking into requiring the following:
+In addition, we require that no known vulnerabilities are present. This translates to the following:
 * BEAST mitigated
-* Secure renegotiation supported
+* Insecure renegotiation not supported
+* Compression not supported
