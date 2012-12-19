@@ -1,5 +1,4 @@
-# Requirements
-
+This page documents the FIPS criteria, as used by SSL Labs.
 * Trusted certificate
 * SSL 2.0 not supported
 * Strong private key
