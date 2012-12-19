@@ -7,7 +7,7 @@ This page documents the FIPS criteria, as used by SSL Labs.
   * 160+ bits if EC
 * Only FIPS-approved suites enabled (see the list below)
 
-# Cipher suites
+## Cipher suites
 
 Sources:
  1. [FIPS 140 Compliant Mode for SunJSSE](http://docs.oracle.com/javase/7/docs/technotes/guides/security/jsse/FIPS.html)
