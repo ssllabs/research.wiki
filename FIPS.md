@@ -1,3 +1,15 @@
+# Requirements
+
+* Trusted certificate
+* SSL 2.0 not supported
+* Strong private key
+  * 1024+ bits if RSA (will change to 2048+ in the near future)
+  * 1024+ bits if DSA (will change to 2048+ in the near future)
+  * 160+ bits if EC
+* Only FIPS-approved suites enabled (see the list below)
+
+# Cipher suites
+
 Sources:
  1. [FIPS 140 Compliant Mode for SunJSSE](http://docs.oracle.com/javase/7/docs/technotes/guides/security/jsse/FIPS.html)
  2. [Cipher Suites in Schannel](http://msdn.microsoft.com/en-us/library/windows/desktop/aa374757%28v=vs.85%29.aspx)
