@@ -1,10 +1,12 @@
-This wiki is where we intend to keep various small and big bits of information relating to SSL/TLS, PKI, and similar topics.
+This wiki is where we intend to keep various small and big bits of information relating to SSL/TLS, PKI, and similar topics. Contributions are welcome.
 
-Contributions are welcome.
-
+Known problems:
 * [[CRIME|CRIME]]
-* [[TLS Compression|TLS Compression]]
 * [[BEAST|BEAST]]
+* [[RC4|RC4]]
+* [[Lucky 13|Lucky 13]
+Other content:
+* [[TLS Compression|TLS Compression]]
 * [[PCI SSL Requirements|PCI SSL Requirements]]
 * [[Passive SSL client fingerprinting|Passive SSL client fingerprinting]]
 * [[Extended Validation Certificates|Extended Validation Certificates]]
@@ -12,4 +14,3 @@ Contributions are welcome.
 * [[FIPS Requirements|FIPS Requirements]]
 * [[Assessment Tools|Assessment Tools]]
 * [[Attack Tools|Attack Tools]]
-* [[RC4|RC4]]
