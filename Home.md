@@ -10,4 +10,4 @@ If you are interested in contributing to this wiki, we will be happy to give you
 * [[Extended Validation Certificates|Extended Validation Certificates]]
 * [[TLS Extensions|TLS Extensions]]
 * [[FIPS Requirements|FIPS Requirements]]
-* [[Assessment Tools|Assessment |Tools]]
+* [[Assessment Tools|Assessment Tools]]
