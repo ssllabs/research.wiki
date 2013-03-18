@@ -1,3 +1,5 @@
+This page contains links to available SSL assessment tools. Reviews will be added later.
+
 * [SSL Labs](https://www.ssllabs.com/ssltest/)
 * [SSLScan](http://sourceforge.net/projects/sslscan/)
 * [SSLyze](https://github.com/iSECPartners/sslyze)
