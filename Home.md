@@ -11,7 +11,7 @@ Tools:
 * [[Assessment Tools|Assessment Tools]]
 * [[Attack Tools|Attack Tools]]
 
-Other content:
+Other stuff:
 
 * [[TLS Compression|TLS Compression]]
 * [[PCI SSL Requirements|PCI SSL Requirements]]
