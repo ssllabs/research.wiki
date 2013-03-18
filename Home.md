@@ -7,6 +7,10 @@ Known problems:
 * [[Lucky 13|Lucky 13]]
 * [[RC4|RC4]]
 
+Tools:
+* [[Assessment Tools|Assessment Tools]]
+* [[Attack Tools|Attack Tools]]
+
 Other content:
 
 * [[TLS Compression|TLS Compression]]
@@ -15,5 +19,3 @@ Other content:
 * [[Extended Validation Certificates|Extended Validation Certificates]]
 * [[TLS Extensions|TLS Extensions]]
 * [[FIPS Requirements|FIPS Requirements]]
-* [[Assessment Tools|Assessment Tools]]
-* [[Attack Tools|Attack Tools]]
