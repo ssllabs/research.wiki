@@ -5,6 +5,6 @@ This page contains links to available SSL assessment tools. Reviews will be adde
 * [SSLScan Windows Port](https://code.google.com/p/sslscan-win/)
 * [SSLyze](https://github.com/iSECPartners/sslyze)
 * [ssl-cipher-suite-enum](http://labs.portcullis.co.uk/application/ssl-cipher-suite-enum/)
-* [TestSSLServer](http://www.bolet.org/TestSSLServer/)
 * [SSL Audit](http://blog.zoller.lu/2013/03/tool-ssl-audit-v08-release.html)
+* [TestSSLServer](http://www.bolet.org/TestSSLServer/)
 * [TLSSLed](http://www.taddong.com/en/lab.html#TLSSLED)
