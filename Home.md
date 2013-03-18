@@ -5,7 +5,9 @@ Known problems:
 * [[BEAST|BEAST]]
 * [[RC4|RC4]]
 * [[Lucky 13|Lucky 13]
+
 Other content:
+
 * [[TLS Compression|TLS Compression]]
 * [[PCI SSL Requirements|PCI SSL Requirements]]
 * [[Passive SSL client fingerprinting|Passive SSL client fingerprinting]]
