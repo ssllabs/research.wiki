@@ -1,4 +1,5 @@
+* [CookieCadger](https://www.cookiecadger.com/)
 * [Firesheep](http://codebutler.com/firesheep/)
+* [middler](https://code.google.com/p/middler/)
 * [sslstrip](http://www.thoughtcrime.org/software/sslstrip/)
 * [THC-SSL-DOS](http://www.thc.org/thc-ssl-dos/)
-* [CookieCadger](https://www.cookiecadger.com/)
