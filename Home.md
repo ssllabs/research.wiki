@@ -3,8 +3,9 @@ This wiki is where we intend to keep various small and big bits of information r
 Known problems:
 * [[CRIME|CRIME]]
 * [[BEAST|BEAST]]
-* [[RC4|RC4]]
+* [[Insecure Renegotiation|Insecure Renegotiation]]
 * [[Lucky 13|Lucky 13]]
+* [[RC4|RC4]]
 
 Other content:
 
