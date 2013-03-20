@@ -19,3 +19,4 @@ Other stuff:
 * [[Extended Validation Certificates|Extended Validation Certificates]]
 * [[TLS Extensions|TLS Extensions]]
 * [[FIPS Requirements|FIPS Requirements]]
+* [[Long Handshake Intolerance|Long Handshake Intolerance]]
