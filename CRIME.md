@@ -1,2 +1,2 @@
-* [CRIME: Information leakage attack against SSL/TLS](http://blog.ivanristic.com/2012/09/it-seems-that-it-is-that-time-of-year-again-when-julian-and-thai-present-their-most-recent-attack-against-crypto-system-t.html)
+* [CRIME: Information leakage attack against SSL/TLS](http://blog.ivanristic.com/2012/09/crime-information-leakage-attack-against-ssl-tls.html)
 * [CRIME Slides](https://docs.google.com/presentation/d/11eBmGiHbYcHR9gL5nDyZChu_-lCa2GizeuOfaLU2HOU/preview?sle=true#slide=id.g1e59c14c_1_64)
