@@ -7,8 +7,7 @@ Browsers are thought not to be affected, but some other tools may be. In particu
 
 Michael Tschannen says:
 
-* The issue is fixed according to F5 in 10.2.4, they are however not mentioned in any release notes (I have just checked until 11.x)
-* To debug the issue on an F5, the log level of "SSH" needs to be at least "Informational":
-
-    Mar 22 09:44:21 local/tmm info tmm[4696]: 01260013:6: SSL Handshake failed for TCP from x.x.x.x:443 to x.x.x.x:49549
-    Mar 22 09:44:21 local/tmm info tmm[4696]: 01260013:6: SSL Handshake failed for TCP from x.x.x.x:443 to x.x.x.x:49551
+>* The issue is fixed according to F5 in 10.2.4, they are however not mentioned in any release notes (I have >just checked until 11.x)
+>* To debug the issue on an F5, the log level of "SSH" needs to be at least "Informational".
+>
+>    Mar 22 09:44:21 local/tmm info tmm[4696]: 01260013:6: SSL Handshake failed for TCP from x.x.x.x:443 to x.x.x.x:49549
