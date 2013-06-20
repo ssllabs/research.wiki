@@ -10,6 +10,7 @@ Known problems:
 Tools:
 * [[Assessment Tools|Assessment Tools]]
 * [[Attack Tools|Attack Tools]]
+* [[Configuration Tools|Configuration Tools]]
 
 Other stuff:
 
