@@ -1,4 +1,7 @@
-## Session Resumption
+### Renegotiation
+See here http://blog.ivanristic.com/2009/12/testing-for-ssl-renegotiation.html
+
+### Session Resumption
 Execute the following command:
 
     $ openssl s_client -connect example.com:443 -reconnect -no_ticket 2>/dev/null | grep Session-ID:
