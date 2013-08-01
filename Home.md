@@ -11,6 +11,7 @@ Tools:
 * [[Assessment Tools|Assessment Tools]]
 * [[Attack Tools|Attack Tools]]
 * [[Configuration Tools|Configuration Tools]]
+* [[Manual Testing|Manual Testing]]
 
 Other stuff:
 
