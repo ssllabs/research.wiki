@@ -101,6 +101,6 @@ Configuration with RC4 used as the last resort:
 
 ### Final Remarks
 
- * There's a vast number of SSL/TLS clients in deployment, each potentially supporting a unique list of cipher suites.
+ * There's a vast number of SSL/TLS clients in deployment, each potentially supporting a unique list of cipher suites. It is impossible to guarantee consistent results across such a large user base.
  * The Handshake Simulation feature of SSL Labs is of great help when choosing cipher suite configuration. It supports a wide range of desktop browsers (including older versions). However, do note that the support for mobile devices is not very good at the moment.
  * Configuring OpenSSL can be tricky. I recommend reading the (free) [OpenSSL Cookbook](https://www.feistyduck.com/books/bulletproof-ssl-tls-and-pki/), which describes the configuration in detail.
