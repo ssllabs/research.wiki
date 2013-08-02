@@ -2,7 +2,7 @@
 
 If you're new to Forward Secrecy, please read the following links first:
 
- * [SSL Labs: Deploying Forward Secrecy](http://blog.ivanristic.com/2013/06/ssl-labs-deploying-forward-secrecy.html) first.
+ * [SSL Labs: Deploying Forward Secrecy](http://blog.ivanristic.com/2013/06/ssl-labs-deploying-forward-secrecy.html)
  * [SSL/TLS & Perfect Forward Secrecy](http://vincent.bernat.im/en/blog/2011-ssl-perfect-forward-secrecy.html)
 
 ### Requirements
