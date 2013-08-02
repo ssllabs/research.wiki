@@ -29,6 +29,14 @@ Assuming these requirements are satisfied, you can enable Forward Secrecy in two
     ssl_prefer_server_ciphers on;
     ssl_ciphers DESIRED_SUITE_CONFIGURATION_FROM_BELOW;
 
+### RC4 versus BEAST
+
+Today, only TLS 1.2 with GCM suites offer fully robust security. All other suites suffer from one problem or another (e.g, RC4, Lucky 13, BEAST), but most are difficult to exploit in practice. Because GCM suites are not yet widely supported, most communication today is carried out using one of the slightly flawed cipher suites. It is not possible to do better if you're running a public web site.
+
+The one choice you can make today is whether to prioritize RC4 in most cases. If you do, you will be safer against the BEAST attack, but vulnerable to the RC4 attacks. If you remove RC4, you will be vulnerable against BEAST, but the risk is quite small. Given that both issues are relatively small, the choice isn't clear.
+
+However, the trend is clear. Over time, RC4 attacks are going to get better, and the number of users vulnerable to the BEAST attack is going to get smaller.
+
 ### Configuring OpenSSL (with RC4)
 
 This configuration assumes you wish to deploy best-possible configuration supporting Forward Secrecy, and that you have a preference for GCM suites (resistant to timing attacks) and RC4 (resistant to BEAST). To achieve best performance, the faster ECDHE suites are used whenever possible.
@@ -79,3 +87,7 @@ Issues:
  * Internet Explorer, in all versions, does not support the ECDHE and RC4 combination (which supports Forward Secrecy and is resistant to BEAST). Thus, strictly speaking, it will not negotiate a suite that is BEAST resistant. But IE has long patched the BEAST vulnerability and so that shouldn't be a worry.
  * Same comment for Firefox on Red Hat systems.
  * It is impossible to support Forward Secrecy for IE8 running on Windows XP, because this browser does not support the necessary suites. The same is probably true for any IE version running on Windows XP. If you'd rather not handshake with such browsers, add "!RC4-SHA" to the configuration.
+
+### Configuring OpenSSL (without RC4)
+
+TODO
