@@ -25,7 +25,7 @@ Assuming these requirements are satisfied, you can enable Forward Secrecy in two
 
     ssl_protocols TLSv1 TLSv1.1 TLSv1.2;
     ssl_prefer_server_ciphers on;
-    ssl_ciphers DESIRED_SUITE_CONFIGURATION_FROM_BELOW;
+    ssl_ciphers "DESIRED_SUITE_CONFIGURATION_FROM_BELOW";
 
 ### RC4 versus BEAST
 
