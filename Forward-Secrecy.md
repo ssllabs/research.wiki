@@ -1,4 +1,4 @@
-**Note: this is work in progress. Another version, without RC4, will be added soon.**
+**Note: this is work in progress.**
 
 If you're new to Forward Secrecy, please read the following links first:
 
