@@ -98,3 +98,9 @@ Issues:
 Configuration with RC4 used as the last resort:
 
     EECDH+ECDSA+AESGCM:EECDH+aRSA+AESGCM:EECDH+ECDSA+SHA256:EECDH+aRSA+SHA256:EECDH+aRSA:EDH:+RC4:RC4 !aNULL:!eNULL:!LOW:!3DES:!MD5:!EXP:!PSK:!SRP:!DSS
+
+### Final Remarks
+
+ * There's a vast number of SSL/TLS clients in deployment, each potentially supporting a unique list of cipher suites.
+ * The Handshake Simulation feature of SSL Labs is of great help when choosing cipher suite configuration. It supports a wide range of desktop browsers (including older versions). However, do note that the support for mobile devices is not very good at the moment.
+ * Configuring OpenSSL can be tricky. I recommend reading the (free) [OpenSSL Cookbook](https://www.feistyduck.com/books/bulletproof-ssl-tls-and-pki/), which describes the configuration in detail.
