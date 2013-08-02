@@ -88,4 +88,13 @@ Issues:
 
 ### Configuring OpenSSL (without RC4)
 
+Configuration without RC4:
+
     EECDH+ECDSA+AESGCM:EECDH+aRSA+AESGCM:EECDH+ECDSA+SHA256:EECDH+aRSA+SHA256:EECDH+aRSA:EDH !aNULL:!eNULL:!LOW:!3DES:!MD5:!EXP:!PSK:!SRP:!DSS !RC4 
+
+Issues:
+ * IE browsers running on Windows XP shall not be able to connect.
+
+Configuration with RC4 used as the last resort:
+
+    EECDH+ECDSA+AESGCM:EECDH+aRSA+AESGCM:EECDH+ECDSA+SHA256:EECDH+aRSA+SHA256:EECDH+aRSA:EDH:+RC4:RC4 !aNULL:!eNULL:!LOW:!3DES:!MD5:!EXP:!PSK:!SRP:!DSS
