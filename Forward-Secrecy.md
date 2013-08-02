@@ -27,7 +27,7 @@ Assuming these requirements are satisfied, you can enable Forward Secrecy in two
     ssl_prefer_server_ciphers on;
     ssl_ciphers DESIRED_SUITE_CONFIGURATION_FROM_BELOW;
 
-### Configuring OpenSSL
+### Configuring OpenSSL (with RC4)
 
 This configuration assumes you wish to deploy best-possible configuration supporting Forward Secrecy, and that you have a preference for GCM suites (resistant to timing attacks) and RC4 (resistant to BEAST).
 
