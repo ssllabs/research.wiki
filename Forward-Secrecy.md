@@ -19,15 +19,17 @@ Assuming these requirements are satisfied, you can enable Forward Secrecy in two
 
     SSLProtocol all -SSLv2 -SSLv3
     SSLHonorCipherOrder on
-    SSLCipherSuite "EECDH+AESGCM:EECDH+SHA256:EECDH+SHA384:EECDH+RC4:EDH+aRSA:EECDH:RC4 !aNULL:!eNULL:!LOW:!3DES:!MD5:!EXP:!PSK:!SRP"
+    SSLCipherSuite "DESIRED_CONFIGURATION_FROM_BELOW"
 
 ### nginx
 
     ssl_protocols TLSv1 TLSv1.1 TLSv1.2;
     ssl_prefer_server_ciphers on;
-    ssl_ciphers EECDH+AESGCM:EECDH+SHA256:EECDH+SHA384:EECDH+RC4:EDH+aRSA:EECDH:RC4 !aNULL:!eNULL:!LOW:!3DES:!MD5:!EXP:!PSK:!SRP;
+    ssl_ciphers DESIRED_CONFIGURATION_FROM_BELOW;
 
 ### Configuring OpenSSL
+
+This configuration assumes you prefer RC4 over CBC suites.
 
     $ openssl ciphers -V 'EECDH+AESGCM:EECDH+SHA256:EECDH+SHA384:EECDH+RC4:EDH+aRSA:EECDH:RC4 !aNULL:!eNULL:!LOW:!3DES:!MD5:!EXP:!PSK:!SRP'
           0xC0,0x30 - ECDHE-RSA-AES256-GCM-SHA384 TLSv1.2 Kx=ECDH     Au=RSA  Enc=AESGCM(256) Mac=AEAD
@@ -61,3 +63,8 @@ Notes:
  * The main 2 suites [for the current browsers, most of which do not support TLS 1.2] are ECDHE-RSA-RC4-SHA and ECDHE-ECDSA-RC4-SHA, used for RSA and ECDSA certificates, respectively.
  * The DHE suites are there to support those rare browsers that do not support ECDHE. (Opera before version 15 is one such brower. It also appears that Firefox on Red Hat systems ships without ECDHE support.) These suites are slower, but the majority of browsers will prefer ECDHE.
  * The RC4-SHA suite at the end is there to support IE8 running on Windows XP. (And possibly IE6, but I have not double-checked.)
+
+Issues:
+ * Internet Explorer, in all versions, does not support the ECDHE and RC4 combination. Thus, strictly speaking, it will not negotiate a suite that is BEAST resistant. But IE has long patched the BEAST vulnerability.
+ * Same comment for Firefox on Red Hat systems.
+ * It is impossible to support Forward Secrecy for IE8 running on Windows XP, because this browser does not support the necessary suites. The same is probably true for any IE version running on Windows XP. If you'd rather not handshake with such browsers, add "!RC4-SHA" to the configuration.
