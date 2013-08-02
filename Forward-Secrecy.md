@@ -1,5 +1,3 @@
-**Note: this is work in progress.**
-
 If you're new to Forward Secrecy, please read the following links first:
 
  * [SSL Labs: Deploying Forward Secrecy](http://blog.ivanristic.com/2013/06/ssl-labs-deploying-forward-secrecy.html)
@@ -90,4 +88,4 @@ Issues:
 
 ### Configuring OpenSSL (without RC4)
 
-TODO
+    EECDH+ECDSA+AESGCM:EECDH+aRSA+AESGCM:EECDH+ECDSA+SHA256:EECDH+aRSA+SHA256:EECDH+aRSA:EDH !aNULL:!eNULL:!LOW:!3DES:!MD5:!EXP:!PSK:!SRP:!DSS !RC4 
