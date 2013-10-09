@@ -1,4 +1,6 @@
-This page contains links to available SSL assessment tools. Reviews will be added later.
+This page contains links to available SSL assessment tools.
+
+### Server assessment
 
 * [OpenSSL](https://www.openssl.org) comes with a command-line tool (s_client) that can be used for assessment purposes. This tool requires a great deal of knowledge, but it is often the most reliable way to perform troubleshooting.
 * [SSL Labs](https://www.ssllabs.com/ssltest/) provides comprehensive SSL/TLS and PKI assessment of any publicly available SSL server.
@@ -9,3 +11,10 @@ This page contains links to available SSL assessment tools. Reviews will be adde
 * [SSL Audit](http://blog.zoller.lu/2013/03/tool-ssl-audit-v08-release.html)
 * [TestSSLServer](http://www.bolet.org/TestSSLServer/)
 * [TLSSLed](http://www.taddong.com/en/lab.html#TLSSLED)
+
+### Client assessment
+
+* [DCSEC Research Group at Leibniz University Hannover](https://cc.dcsec.uni-hannover.de/)
+* [Janusz Dziemidowicz's TLS client information](https://tlsinfo.nails.eu.org/)
+* [Mike's Toolbox](https://www.mikestoolbox.net/)
+* [SSL Labs Client Test](https://www.ssllabs.com/ssltest/viewMyClient.html)
