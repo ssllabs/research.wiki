@@ -14,7 +14,7 @@ This page contains links to available SSL assessment tools.
 
 ### Client assessment
 
-* [DCSEC Research Group at Leibniz University Hannover](https://cc.dcsec.uni-hannover.de/)
+* [DCSEC Research Group at Leibniz University Hannover](https://cc.dcsec.uni-hannover.de/); does not correctly identify the best supported protocol and some cipher suites.
 * [Janusz Dziemidowicz's TLS client information](https://tlsinfo.nails.eu.org/)
 * [Mike's Toolbox](https://www.mikestoolbox.net/)
 * [SSL Labs Client Test](https://www.ssllabs.com/ssltest/viewMyClient.html)
