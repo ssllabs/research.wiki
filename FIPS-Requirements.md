@@ -14,6 +14,7 @@ Sources:
  2. [Cipher Suites in Schannel](http://msdn.microsoft.com/en-us/library/windows/desktop/aa374757%28v=vs.85%29.aspx)
  3. NIST Special Publication 800-57: Recommendation for Key Management: Part 3: Application-Specific Key Management Guidance (Tables 4.1, 4.2, 4.3, and 4.4)
  4. OpenSSL FIPS suites (openssl ciphers -V FIPS, using OpenSSL 1.0.1e)
+ 5. [Update adds new TLS cipher suites and changes cipher suite priorities in Windows 8.1 and Windows Server 2012 R2](http://support.microsoft.com/kb/2929781/en-us)
 
 The following suites are considered to be FIPS compliant by the SSL Labs assessment code:
 * 0x02 - TLS_RSA_WITH_NULL_SHA [3]
@@ -56,10 +57,10 @@ The following suites are considered to be FIPS compliant by the SSL Labs assessm
 * 0x93 - TLS_RSA_PSK_WITH_3DES_EDE_CBC_SHA [3]
 * 0x94 - TLS_RSA_PSK_WITH_AES_128_CBC_SHA [3]
 * 0x95 - TLS_RSA_PSK_WITH_AES_256_CBC_SHA [3]
-* 0x9c - [4]
-* 0x9d - [4]
-* 0x9e - [4]
-* 0x9f - [4]
+* 0x9c - [4][5]
+* 0x9d - [4][5]
+* 0x9e - [4][5]
+* 0x9f - [4][5]
 * 0xa2 - [4]
 * 0xa3 - [4]
 * 0xa6 - [4]
