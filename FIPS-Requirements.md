@@ -12,7 +12,7 @@ This page documents the FIPS criteria, as used by SSL Labs.
 Sources:
  1. [FIPS 140 Compliant Mode for SunJSSE](http://docs.oracle.com/javase/7/docs/technotes/guides/security/jsse/FIPS.html)
  2. [Cipher Suites in Schannel](http://msdn.microsoft.com/en-us/library/windows/desktop/aa374757%28v=vs.85%29.aspx)
- 3. NIST Special Publication 800-57: Recommendation for Key Management: Part 3: Application-Specific Key Management Guidance (Tables 4.1, 4.2, 4.3, and 4.4)
+ 3. [NIST Special Publication 800-57: Recommendation for Key Management: Part 3: Application-Specific Key Management Guidance (Tables 4.1, 4.2, 4.3, and 4.4)](http://csrc.nist.gov/publications/nistpubs/800-57/sp800-57_PART3_key-management_Dec2009.pdf) from [NIST Special Publications] (http://csrc.nist.gov/publications/PubsSPs.html)
  4. OpenSSL FIPS suites (openssl ciphers -V FIPS, using OpenSSL 1.0.1e)
  5. [Update adds new TLS cipher suites and changes cipher suite priorities in Windows 8.1 and Windows Server 2012 R2](http://support.microsoft.com/kb/2929781/en-us)
 
