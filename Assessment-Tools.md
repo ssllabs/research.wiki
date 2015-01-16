@@ -6,6 +6,7 @@ This page contains links to available SSL assessment tools.
 * [Comodo SSL Analyzer](https://sslanalyzer.comodoca.com/)
 * [GlobalSign SSL Check](https://sslcheck.globalsign.com/en_US) implemented using the SSL Labs API. 
 * [OpenSSL](https://www.openssl.org) comes with a command-line tool (s_client) that can be used for assessment purposes. This tool requires a great deal of knowledge, but it is often the most reliable way to perform troubleshooting.
+* [O-Saft](https://www.owasp.org/index.php/O-Saft)
 * [**SSL Labs**](https://www.ssllabs.com/ssltest/) provides comprehensive SSL/TLS and PKI assessment of any publicly available SSL server.
 * [SSLScan](http://sourceforge.net/projects/sslscan/)
 * [SSLScan Windows Port](https://code.google.com/p/sslscan-win/)
