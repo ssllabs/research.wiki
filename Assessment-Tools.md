@@ -14,6 +14,7 @@ This page contains links to available SSL assessment tools.
 * [ssl-cipher-suite-enum](http://labs.portcullis.co.uk/application/ssl-cipher-suite-enum/)
 * [SSL Audit](http://blog.zoller.lu/2013/03/tool-ssl-audit-v08-release.html)
 * [TestSSLServer](http://www.bolet.org/TestSSLServer/)
+* [testssl.sh](http://testssl.sh)
 * [TLSSLed](http://www.taddong.com/en/lab.html#TLSSLED)
 
 ### Client assessment
