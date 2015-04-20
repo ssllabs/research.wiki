@@ -1,4 +1,5 @@
 * [Certification Authority Trust Tracker (CATT)](https://github.com/kirei/catt)
 * [CFSSL TRUST](https://github.com/cloudflare/cfssl_trust)
+* [Mozilla's Root Store](https://hg.mozilla.org/mozilla-central/raw-file/tip/security/nss/lib/ckfw/builtins/certdata.txt)
 * [Powershell-PKI](https://github.com/bklockwood/Powershell-PKI)
 * [SSLyze trust stores](https://github.com/nabla-c0d3/sslyze/tree/master/plugins/data/trust_stores)
