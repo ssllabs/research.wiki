@@ -16,6 +16,7 @@ This page contains links to available SSL assessment tools.
 * [TestSSLServer](http://www.bolet.org/TestSSLServer/)
 * [testssl.sh](http://testssl.sh)
 * [TLSSLed](http://www.taddong.com/en/lab.html#TLSSLED)
+* [Raymii's SSL tester](https://tls.so/)
 
 ### Client assessment
 
