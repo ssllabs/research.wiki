@@ -2,5 +2,6 @@
 * [CFSSL TRUST](https://github.com/cloudflare/cfssl_trust)
 * [Mozilla's Root Store](https://hg.mozilla.org/mozilla-central/raw-file/tip/security/nss/lib/ckfw/builtins/certdata.txt)
 * [Mozilla's Root Store; converted to PEM](http://curl.haxx.se/docs/caextract.html)
+* [Mozilla's Root Store; Adam Langley's Go Tool to PEM](https://github.com/agl/extract-nss-root-certs)
 * [Powershell-PKI](https://github.com/bklockwood/Powershell-PKI)
 * [SSLyze trust stores](https://github.com/nabla-c0d3/sslyze/tree/master/plugins/data/trust_stores)
