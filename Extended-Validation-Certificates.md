@@ -6,7 +6,7 @@ You can retrieve the EV OIDs accepted by various browsers from the following loc
 
 * Apple
   * [10.8.2](http://opensource.apple.com/source/security_certificates/security_certificates-55024.2/evroot.config)
-* [Chromium](http://src.chromium.org/viewvc/chrome/trunk/src/net/base/ev_root_ca_metadata.cc?view=markup)
+* [Chromium](http://src.chromium.org/viewvc/chrome/trunk/src/net/cert/ev_root_ca_metadata.cc?view=markup)
 * Opera
   * [v9.5x and v9.6x](https://certs.opera.com/02/ev-oids.xml)
   * [v10+](https://certs.opera.com/03/ev-oids.xml)
