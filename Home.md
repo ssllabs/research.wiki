@@ -17,7 +17,7 @@ Other stuff:
 * [[Root Stores|Root Stores]]
 * [[Forward Secrecy|Forward Secrecy]]
 * [[TLS Compression|TLS Compression]]
-* [[PCI SSL Requirements|PCI SSL Requirements]]
+* [[PCI DSS Requirements|PCI DSS Requirements]]
 * [[Passive SSL client fingerprinting|Passive SSL client fingerprinting]]
 * [[Extended Validation Certificates|Extended Validation Certificates]]
 * [[TLS Extensions|TLS Extensions]]
