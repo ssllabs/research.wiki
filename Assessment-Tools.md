@@ -18,6 +18,9 @@ This page contains links to available SSL assessment tools.
 * [TLSSLed](http://www.taddong.com/en/lab.html#TLSSLED)
 * [Raymii's SSL tester](https://tls.so/)
 * [cipherscan](https://github.com/jvehent/cipherscan) (cli-tool)
+* [DigiCert Certificate Checker](https://www.digicert.com/help/) (online checker)
+* [DigiCert Certificate Inspector](https://www.digicert.com/cert-inspector.htm) (local agent, GUI and CLI)
+* [DigiCert Certificate Utility](https://www.digicert.com/util/)
 
 ### Client assessment
 
