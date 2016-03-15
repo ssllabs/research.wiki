@@ -4,4 +4,4 @@
 * [Mozilla's Root Store; converted to PEM](http://curl.haxx.se/docs/caextract.html)
 * [Mozilla's Root Store; Adam Langley's Go Tool to PEM](https://github.com/agl/extract-nss-root-certs)
 * [Powershell-PKI](https://github.com/bklockwood/Powershell-PKI)
-* [SSLyze trust stores](https://github.com/nabla-c0d3/sslyze/tree/master/plugins/data/trust_stores)
+* [SSLyze trust stores](https://github.com/nabla-c0d3/sslyze/tree/master/sslyze/plugins/data/trust_stores)
