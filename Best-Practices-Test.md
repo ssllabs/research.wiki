@@ -1,5 +1,5 @@
-Private Key and Certificate
-===========================
+1 Private Key and Certificate
+=============================
 
 In TLS, all security starts with the server's cryptographic identity; a
 strong private key is needed to prevent attackers from carrying out
@@ -8,8 +8,8 @@ certificate, which grants the private key the right to represent a
 particular hostname. Without these two fundamental building blocks,
 nothing else can be secure.
 
-Use 2048-Bit Private Keys
--------------------------
+1.1 Use 2048-Bit Private Keys
+-----------------------------
 
 For most web sites, security provided by 2,048-bit RSA keys is
 sufficient. The RSA public key algorithm is widely supported, which
@@ -24,8 +24,8 @@ do. It's possible to get the best of both worlds and deploy with RSA and
 ECDSA keys simultaneously if you don't mind the overhead of managing
 such a setup.
 
-Protect Private Keys
---------------------
+1.2 Protect Private Keys
+------------------------
 
 Treat your private keys as an important asset, restricting access to the
 smallest possible group of employees while still keeping your
@@ -54,8 +54,8 @@ arrangements practical. Recommended policies include the following:
     you should also generate new private keys whenever you're getting a
     new certificate.
 
-Ensure Sufficient Hostname Coverage
------------------------------------
+1.3 Ensure Sufficient Hostname Coverage
+---------------------------------------
 
 Ensure that your certificates cover all the names you wish to use with a
 site. Your goal is to avoid invalid certificate warnings, which confuse
@@ -78,8 +78,8 @@ be abused to transfer vulnerabilities from one web site or server to all
 other sites and servers that use the same certificate (even when the
 underlying private keys are different).
 
-Obtain Certificates from a Reliable CA
---------------------------------------
+1.4 Obtain Certificates from a Reliable CA
+------------------------------------------
 
 Select a Certification Authority (CA) that is reliable and serious about
 its certificate business and security. Consider the following criteria
@@ -124,8 +124,8 @@ Choose a CA that will give you good support if and when you need it.
 > CAs who need extra time to propagate new certificates to their OCSP
 > responders.
 
-Use Strong Certificate Signature Algorithms
--------------------------------------------
+1.5 Use Strong Certificate Signature Algorithms
+-----------------------------------------------
 
 Certificate security depends *(1)* on the strength of the private key
 that was used to sign the certificate and *(2)* the strength of the
@@ -137,16 +137,16 @@ certificate from a public CA. The existing SHA1 certificates will
 continue to work (with warnings in some browsers), but only until the
 end of 2016.
 
-Configuration
-=============
+2 Configuration
+===============
 
 With correct TLS server configuration, you ensure that your credentials
 are properly presented to the site’s visitors, that only secure
 cryptographic primitives are used, and that all known weaknesses are
 mitigated.
 
-Use Complete Certificate Chains
--------------------------------
+2.1 Use Complete Certificate Chains
+-----------------------------------
 
 In most deployments, the server certificate alone is insufficient; two
 or more certificates are needed to build a complete chain of trust. A
@@ -161,8 +161,8 @@ sometimes difficult to diagnose because some browsers can reconstruct
 incomplete chains and some can’t. All browsers tend to cache and reuse
 intermediate certificates.
 
-Use Secure Protocols
---------------------
+2.2 Use Secure Protocols
+------------------------
 
 There are five protocols in the SSL/TLS family: SSL v2, SSL v3, TLS
 v1.0, TLS v1.1, and TLS v1.2:
@@ -197,8 +197,8 @@ Work is currently under way to design TLS v1.3, with the aims to remove
 all obsolete and insecure features and to make improvements that will
 keep our communication secure in the following decades.
 
-Use Secure Cipher Suites
-------------------------
+2.3 Use Secure Cipher Suites
+----------------------------
 
 To communicate securely, you must first ascertain that you are
 communicating directly with the desired party (and not through someone
@@ -261,8 +261,8 @@ keys, as your starting point:
 > OpenSSL. For deployment in other environments (e.g., IIS), you'll need
 > to use the standard TLS suite names.[1]
 
-Select Best Cipher Suites
--------------------------
+2.4 Select Best Cipher Suites
+-----------------------------
 
 In SSL v3 and later protocol versions, clients submit a list of cipher
 suites that they support, and servers choose one suite from the list to
@@ -271,8 +271,8 @@ select the first supported suite from the client's list. Having servers
 actively select the best available cipher suite is critical for
 achieving the best security.
 
-Use Forward Secrecy
--------------------
+2.5 Use Forward Secrecy
+-----------------------
 
 Forward secrecy (sometimes also called perfect forward secrecy) is a
 protocol feature that enables secure conversations that are not
@@ -285,8 +285,8 @@ also use DHE suites as fallback after ECDHE. Avoid the RSA key exchange
 unless absolutely necessary. My proposed default configuration in
 Section 2.3 contains only suites that provide forward secrecy.
 
-Use Strong Key Exchange
------------------------
+2.6 Use Strong Key Exchange
+---------------------------
 
 For the key exchange, public sites can typically choose between the
 classic ephemeral Diffie-Hellman key exchange (DHE) and its elliptic
@@ -305,8 +305,8 @@ servers should prefer ECDHE, which is both stronger and faster. The
 `secp256r1` named curve (also known as `P-256`) is a good choice in this
 case.
 
-Mitigate Known Problems
------------------------
+2.7 Mitigate Known Problems
+---------------------------
 
 There have been several serious attacks against SSL and TLS in recent
 years, but they should generally not concern you if you're running
@@ -317,8 +317,8 @@ practice to keep an eye on what happens in security. Promptly apply
 vendor patches if and when they become available; otherwise, rely on
 workarounds for mitigation.
 
-Performance
-===========
+3 Performance
+=============
 
 Security is our main focus in this guide, but we must also pay attention
 to performance; a secure service that does not satisfy performance
@@ -326,8 +326,8 @@ criteria will no doubt be dropped. With proper configuration, TLS can be
 quite fast. With modern protocols—for example, HTTP/2—it might even be
 faster than plaintext communication.
 
-Avoid Too Much Security
------------------------
+3.1 Avoid Too Much Security
+---------------------------
 
 The cryptographic handshake, which is used to establish secure
 connections, is an operation for which the cost is highly influenced by
@@ -340,16 +340,16 @@ the strength of the ephemeral key exchange beyond 2,048 bits for DHE and
 256 bits for ECDHE. There are no clear benefits of using encryption
 above 128 bits.
 
-Use Session Resumption
-----------------------
+3.2 Use Session Resumption
+--------------------------
 
 Session resumption is a performance-optimization technique that makes it
 possible to save the results of costly cryptographic operations and to
 reuse them for a period of time. A disabled or nonfunctional session
 resumption mechanism may introduce a significant performance penalty.
 
-Use WAN Optimization and HTTP/2
--------------------------------
+3.3 Use WAN Optimization and HTTP/2
+-----------------------------------
 
 These days, TLS overhead doesn't come from CPU-hungry cryptographic
 operations, but from network latency. A TLS handshake, which can start
@@ -361,8 +361,8 @@ other words, to keep existing connections open for a long time
 supporting modern protocols such as HTTP/2 and using WAN optimization
 (usually via content delivery networks).
 
-Cache Public Content
---------------------
+3.4 Cache Public Content
+------------------------
 
 When communicating over TLS, browsers might assume that all traffic is
 sensitive. They will typically use the memory to cache certain
@@ -370,8 +370,8 @@ resources, but once you close the browser, all the content may be lost.
 To gain a performance boost and enable long-term caching of some
 resources, mark public resources (e.g., images) as public.
 
-Use OCSP Stapling
------------------
+3.5 Use OCSP Stapling
+---------------------
 
 OCSP stapling is an extension of the OCSP protocol that delivers
 revocation information as part of the TLS handshake, directly from the
@@ -384,8 +384,8 @@ or unreliable OCSP responder, such web servers might create performance
 issues. For best results, simulate failure conditions to see if they
 might impact your availability.
 
-Use Fast Cryptographic Primitives
----------------------------------
+3.6 Use Fast Cryptographic Primitives
+-------------------------------------
 
 In addition to providing the best security, my recommended cipher suite
 configuration also provides the best performance. Whenever possible, use
@@ -393,8 +393,8 @@ CPUs that support hardware-accelerated AES. After that, if you really
 want a further performance edge (probably not needed for most sites),
 consider using ECDSA keys.
 
-HTTP and Application Security
-=============================
+4 HTTP and Application Security
+===============================
 
 The HTTP protocol and the surrounding platform for web application
 delivery continued to evolve rapidly after SSL was born. As a result of
@@ -402,8 +402,8 @@ that evolution, the platform now contains features that can be used to
 defeat encryption. In this section, we list those features, along with
 ways to use them securely.
 
-Encrypt Everything
-------------------
+4.1 Encrypt Everything
+----------------------
 
 The fact that encryption is optional is probably one of the biggest
 security problems today. We see the following problems:
@@ -421,8 +421,8 @@ Although many of these problems can be mitigated if you know exactly
 what you’re doing, the only way to reliably protect web site
 communication is to enforce encryption throughout—without exception.
 
-Eliminate Mixed Content
------------------------
+4.2 Eliminate Mixed Content
+---------------------------
 
 Mixed-content pages are those that are transmitted over TLS but include
 resources (e.g., JavaScript files, images, CSS files) that are not
@@ -433,8 +433,8 @@ Even if you follow the advice from the previous section and encrypt your
 entire web site, you might still end up retrieving some resources
 unencrypted from third-party web sites.
 
-Understand and Acknowledge Third-Party Trust
---------------------------------------------
+4.3 Understand and Acknowledge Third-Party Trust
+------------------------------------------------
 
 Web sites often use third-party services activated via JavaScript code
 downloaded from another server. A good example of such a service is
@@ -454,8 +454,8 @@ their continued use. A new technology called subresource integrity (SRI)
 could be used to reduce the potential exposure via third-party
 resources.[3]
 
-Secure Cookies
---------------
+4.4 Secure Cookies
+------------------
 
 To be properly secure, a web site requires TLS, but also that all its
 cookies are explicitly marked as secure when they are created. Failure
@@ -464,8 +464,8 @@ tease some information out through clever tricks, even on web sites that
 are 100% encrypted. For best results, consider adding cryptographic
 integrity validation or even encryption to your cookies.
 
-Secure HTTP Compression
------------------------
+4.5 Secure HTTP Compression
+---------------------------
 
 The 2012 CRIME attack showed that TLS compression can't be implemented
 securely. The only solution was to disable TLS compression altogether.
@@ -479,8 +479,8 @@ TIME and BREACH attacks are not easy to carry out, but if someone is
 motivated enough to use them, the impact is roughly equivalent to a
 successful Cross-Site Request Forgery (CSRF) attack.
 
-Deploy HTTP Strict Transport Security
--------------------------------------
+4.6 Deploy HTTP Strict Transport Security
+-----------------------------------------
 
 HTTP Strict Transport Security (HSTS) is a safety net for TLS. It was
 designed to ensure that security remains intact even in the case of
@@ -510,8 +510,8 @@ preloading:
 
     Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
 
-Deploy Content Security Policy
-------------------------------
+4.7 Deploy Content Security Policy
+----------------------------------
 
 Content Security Policy (CSP) is a security mechanism that web sites can
 use to restrict browser operation. Although initially designed to
@@ -533,8 +533,8 @@ configuration:
 > some of the default security features. Over time, as you learn more
 > about CSP, you should change your policy to bring them back.
 
-Do Not Cache Sensitive Content
-------------------------------
+4.8 Do Not Cache Sensitive Content
+----------------------------------
 
 All sensitive content must be communicated only to the intended parties
 and treated accordingly by all devices. Although proxies do not see
@@ -543,16 +543,16 @@ cloud-based application delivery platforms is increasing, which is why
 you need to be very careful when specifying what is public and what is
 not.
 
-Consider Other Threats
-----------------------
+4.9 Consider Other Threats
+--------------------------
 
 TLS is designed to address only one aspect of security—confidentiality
 and integrity of the communication between you and your users—but there
 are many other threats that you need to deal with. In most cases, that
 means ensuring that your web site does not have other weaknesses.
 
-5. Validation
-=============
+5 Validation
+============
 
 With many configuration parameters available for tweaking, it is
 difficult to know in advance what impact certain changes will have.
@@ -563,8 +563,8 @@ configuration to ensure that you start out secure, and then periodically
 to ensure that you stay secure. For public web sites, we recommend the
 free SSL Labs server test.[6]
 
-Advanced Topics
-===============
+6 Advanced Topics
+=================
 
 The following advanced topics are currently outside the scope of our
 guide. They require a deeper understanding of SSL/TLS and Public Key
@@ -601,8 +601,8 @@ support either DNSSEC or DANE (preferring similar features provided by
 HSTS and HPKP instead), but there is some indication that they are
 starting to be used to improve the security of email delivery.
 
-Changes
-=======
+7 Changes
+=========
 
 The first release of this guide was on 24 February 2012. This section
 tracks the document changes over time, starting with version 1.3.
@@ -644,8 +644,8 @@ The following changes were made in this version:
 -   Recommend OCSP Stapling as a performance-improvement measure,
     promoting it to Section 3.5.
 
-Version 1.5 (18 March 2016)
----------------------------
+Version 1.5 (8 June 2016)
+-------------------------
 
 The following changes were made in this version:
 
