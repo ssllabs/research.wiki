@@ -41,11 +41,11 @@ Select a Certification Authority (CA) that is reliable and serious about its cer
 
 **Business focus:** CAs whose activities constitute a substantial part of their business have everything to lose if something goes terribly wrong, and they probably won’t neglect their certificate division by chasing potentially more lucrative opportunities elsewhere.
 
-**Services offered: ** At a minimum, your selected CA should provide support for both Certificate Revocation List (CRL) and Online Certificate Status Protocol (OCSP) revocation methods, with rock-solid network availability and performance. Many sites are happy with domain-validated certificates, but you also should consider if you'll ever require Extended Validation (EV) certificates. In either case, you should have a choice of public key algorithm. Most web sites use RSA today, but ECDSA may become important in the future because of its performance advantages.
+**Services offered:** At a minimum, your selected CA should provide support for both Certificate Revocation List (CRL) and Online Certificate Status Protocol (OCSP) revocation methods, with rock-solid network availability and performance. Many sites are happy with domain-validated certificates, but you also should consider if you'll ever require Extended Validation (EV) certificates. In either case, you should have a choice of public key algorithm. Most web sites use RSA today, but ECDSA may become important in the future because of its performance advantages.
 
-**Certificate management options: ** If you need a large number of certificates and operate in a complex environment, choose a CA that will give you good tools to manage them.
+**Certificate management options:** If you need a large number of certificates and operate in a complex environment, choose a CA that will give you good tools to manage them.
 
-**Support: ** Choose a CA that will give you good support if and when you need it.
+**Support:** Choose a CA that will give you good support if and when you need it.
 
 > **Note**
 >
