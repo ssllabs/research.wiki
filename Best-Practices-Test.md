@@ -85,37 +85,35 @@ Select a Certification Authority (CA) that is reliable and serious about
 its certificate business and security. Consider the following criteria
 when selecting your CA:
 
-Security posture
-:   All CAs undergo regular audits, but some are more serious about
-    security than others. Figuring out which ones are better in this
-    respect is not easy, but one option is to examine their security
-    history, and, more important, how they have reacted to compromises
-    and if they have learned from their mistakes.
+Security posture  
+All CAs undergo regular audits, but some are more serious about security
+than others. Figuring out which ones are better in this respect is not
+easy, but one option is to examine their security history, and, more
+important, how they have reacted to compromises and if they have learned
+from their mistakes.
 
-Business focus
-:   CAs whose activities constitute a substantial part of their business
-    have everything to lose if something goes terribly wrong, and they
-    probably won’t neglect their certificate division by chasing
-    potentially more lucrative opportunities elsewhere.
+Business focus  
+CAs whose activities constitute a substantial part of their business
+have everything to lose if something goes terribly wrong, and they
+probably won’t neglect their certificate division by chasing potentially
+more lucrative opportunities elsewhere.
 
-Services offered
-:   At a minimum, your selected CA should provide support for both
-    Certificate Revocation List (CRL) and Online Certificate Status
-    Protocol (OCSP) revocation methods, with rock-solid network
-    availability and performance. Many sites are happy with
-    domain-validated certificates, but you also should consider if
-    you'll ever require Extended Validation (EV) certificates. In either
-    case, you should have a choice of public key algorithm. Most web
-    sites use RSA today, but ECDSA may become important in the future
-    because of its performance advantages.
+Services offered  
+At a minimum, your selected CA should provide support for both
+Certificate Revocation List (CRL) and Online Certificate Status Protocol
+(OCSP) revocation methods, with rock-solid network availability and
+performance. Many sites are happy with domain-validated certificates,
+but you also should consider if you'll ever require Extended Validation
+(EV) certificates. In either case, you should have a choice of public
+key algorithm. Most web sites use RSA today, but ECDSA may become
+important in the future because of its performance advantages.
 
-Certificate management options
-:   If you need a large number of certificates and operate in a complex
-    environment, choose a CA that will give you good tools to manage
-    them.
+Certificate management options  
+If you need a large number of certificates and operate in a complex
+environment, choose a CA that will give you good tools to manage them.
 
-Support
-:   Choose a CA that will give you good support if and when you need it.
+Support  
+Choose a CA that will give you good support if and when you need it.
 
 > **Note**
 >
@@ -261,7 +259,7 @@ keys, as your starting point:
 >
 > This example configuration uses nonstandard suite names required by
 > OpenSSL. For deployment in other environments (e.g., IIS), you'll need
-> to use the standard TLS suite names.[^1]
+> to use the standard TLS suite names.[1]
 
 Select Best Cipher Suites
 -------------------------
@@ -297,7 +295,7 @@ they're generally insecure in one way or another. The RSA key exchange
 is still very popular, but it doesn't provide forward secrecy.
 
 In 2015, a group of researchers published new attacks against DHE; their
-work is known as the Logjam attack.[^2] The researchers discovered that
+work is known as the Logjam attack.[2] The researchers discovered that
 lower-strength DH key exchanges (e.g., 768 bits) can easily be broken
 and that some well-known 1,024-bit DH groups can be broken by state
 agencies. To be on the safe side, if deploying DHE, configure it with at
@@ -454,7 +452,7 @@ should go a step further than that: learn what services you use and
 remove them, replace them with safer alternatives, or accept the risk of
 their continued use. A new technology called subresource integrity (SRI)
 could be used to reduce the potential exposure via third-party
-resources.[^3]
+resources.[3]
 
 Secure Cookies
 --------------
@@ -475,7 +473,7 @@ The following year, two further attack variations followed. TIME and
 BREACH focused on secrets in HTTP response bodies compressed using HTTP
 compression. Unlike TLS compression, HTTP compression is a necessity and
 can't be turned off. Thus, to address these attacks, changes to
-application code need to be made.[^4]
+application code need to be made.[4]
 
 TIME and BREACH attacks are not easy to carry out, but if someone is
 motivated enough to use them, the impact is roughly equivalent to a
@@ -503,8 +501,8 @@ Adding support for HSTS is the single most important improvement you can
 make for the TLS security of your web sites. New sites should always be
 designed with HSTS in mind and the old sites converted to support it
 wherever possible and as soon as possible. For best security, consider
-using HSTS preloading,[^5] which embeds your HSTS configuration in
-modern browsers, making even the first connection to your site secure.
+using HSTS preloading,[5] which embeds your HSTS configuration in modern
+browsers, making even the first connection to your site secure.
 
 The following configuration example activates HSTS on the main hostname
 and all its subdomains for a period of one year, while also allowing
@@ -563,7 +561,7 @@ introduce changes silently. For that reason, we advise that you use a
 comprehensive SSL/TLS assessment tool initially to verify your
 configuration to ensure that you start out secure, and then periodically
 to ensure that you stay secure. For public web sites, we recommend the
-free SSL Labs server test.[^6]
+free SSL Labs server test.[6]
 
 Advanced Topics
 ===============
@@ -572,39 +570,36 @@ The following advanced topics are currently outside the scope of our
 guide. They require a deeper understanding of SSL/TLS and Public Key
 Infrastructure (PKI), and they are still being debated by experts.
 
-Public Key Pinning
-:   Public key pinning is designed to give web site operators the means
-    to restrict which CAs can issue certificates for their web sites.
-    This feature has been deployed by Google for some time now
-    (hardcoded into their browser, Chrome) and has proven to be very
-    useful in preventing attacks and making the public aware of them. In
-    2014, Firefox also added support for hardcoded pinning. A standard
-    called Public Key Pinning Extension for HTTP[^7] is now available.
-    Public key pinning addresses the biggest weakness of PKI (the fact
-    that any CA can issue a certificate for any web site), but it comes
-    at a cost; deploying requires significant effort and expertise, and
-    creates risk of losing control of your site (if you end up with
-    invalid pinning configuration). You should consider pinning largely
-    only if you're managing a site that might be realistically attacked
-    via a fraudulent certificate.
+Public Key Pinning  
+Public key pinning is designed to give web site operators the means to
+restrict which CAs can issue certificates for their web sites. This
+feature has been deployed by Google for some time now (hardcoded into
+their browser, Chrome) and has proven to be very useful in preventing
+attacks and making the public aware of them. In 2014, Firefox also added
+support for hardcoded pinning. A standard called Public Key Pinning
+Extension for HTTP[7] is now available. Public key pinning addresses the
+biggest weakness of PKI (the fact that any CA can issue a certificate
+for any web site), but it comes at a cost; deploying requires
+significant effort and expertise, and creates risk of losing control of
+your site (if you end up with invalid pinning configuration). You should
+consider pinning largely only if you're managing a site that might be
+realistically attacked via a fraudulent certificate.
 
-DNSSEC and DANE
-:   Domain Name System Security Extensions (DNSSEC) is a set of
-    technologies that add integrity to the domain name system. Today, an
-    active network attacker can easily hijack any DNS request and forge
-    arbitrary responses. With DNSSEC, all responses can be
-    cryptographically tracked back to the DNS root. DNS-based
-    Authentication of Named Entities (DANE) is a separate standard that
-    builds on top of DNSSEC to provide bindings between DNS and TLS.
-    DANE could be used to augment the security of the existing CA-based
-    PKI ecosystem or bypass it altogether.
+DNSSEC and DANE  
+Domain Name System Security Extensions (DNSSEC) is a set of technologies
+that add integrity to the domain name system. Today, an active network
+attacker can easily hijack any DNS request and forge arbitrary
+responses. With DNSSEC, all responses can be cryptographically tracked
+back to the DNS root. DNS-based Authentication of Named Entities (DANE)
+is a separate standard that builds on top of DNSSEC to provide bindings
+between DNS and TLS. DANE could be used to augment the security of the
+existing CA-based PKI ecosystem or bypass it altogether.
 
-    Even though not everyone agrees that DNSSEC is a good direction for
-    the Internet, support for it continues to improve. Browsers don't
-    yet support either DNSSEC or DANE (preferring similar features
-    provided by HSTS and HPKP instead), but there is some indication
-    that they are starting to be used to improve the security of email
-    delivery.
+Even though not everyone agrees that DNSSEC is a good direction for the
+Internet, support for it continues to improve. Browsers don't yet
+support either DNSSEC or DANE (preferring similar features provided by
+HSTS and HPKP instead), but there is some indication that they are
+starting to be used to improve the security of email delivery.
 
 Changes
 =======
@@ -726,27 +721,27 @@ Cognizant Technology Solutions, Dell SecureWorks, Fujitsu, HCL Comnet,
 Infosys, Optiv, NTT, Tata Communications, Verizon and Wipro. The company
 is also a founding member of the Cloud Security Alliance (CSA).
 
-[^1]: [Transport Layer Security (TLS)
-    Parameters](http://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml)
-    (IANA, retrieved 18 March 2016)
+[1] [Transport Layer Security (TLS)
+Parameters](http://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml)
+(IANA, retrieved 18 March 2016)
 
-[^2]: [Weak Diffie-Hellman and the Logjam Attack](https://weakdh.org/)
-    (retrieved 16 March 2016)
+[2] [Weak Diffie-Hellman and the Logjam Attack](https://weakdh.org/)
+(retrieved 16 March 2016)
 
-[^3]: [Subresource
-    Integrity](https://developer.mozilla.org/en-US/docs/Web/Security/Subresource_Integrity)
-    (Mozilla Developer Network, retrieved 16 March 2016)
+[3] [Subresource
+Integrity](https://developer.mozilla.org/en-US/docs/Web/Security/Subresource_Integrity)
+(Mozilla Developer Network, retrieved 16 March 2016)
 
-[^4]: [Defending against the BREACH
-    Attack](https://community.qualys.com/blogs/securitylabs/2013/08/07/defending-against-the-breach-attack)
-    (Qualys Security Labs; 7 August 2013)
+[4] [Defending against the BREACH
+Attack](https://community.qualys.com/blogs/securitylabs/2013/08/07/defending-against-the-breach-attack)
+(Qualys Security Labs; 7 August 2013)
 
-[^5]: [HSTS Preload List](https://hstspreload.appspot.com/) (Google
-    developers, retrieved 16 March 2016)
+[5] [HSTS Preload List](https://hstspreload.appspot.com/) (Google
+developers, retrieved 16 March 2016)
 
-[^6]: [SSL Labs](https://www.ssllabs.com) (retrieved 16 March 2016)
+[6] [SSL Labs](https://www.ssllabs.com) (retrieved 16 March 2016)
 
-[^7]: [RFC 7469: Public Key Pinning Extension for
-    HTTP](https://datatracker.ietf.org/doc/rfc7469/) (Evans et al, April
-    2015)
+[7] [RFC 7469: Public Key Pinning Extension for
+HTTP](https://datatracker.ietf.org/doc/rfc7469/) (Evans et al, April
+2015)
 
