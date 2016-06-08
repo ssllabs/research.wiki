@@ -1,3 +1,5 @@
+**Version 1.5 (8 June 2016)**
+
 SSL/TLS is a deceptively simple technology. It is easy to deploy, and it just
 works--except when it does not. The main problem is that encryption is not
 often easy to deploy _correctly_. To ensure that TLS provides the
