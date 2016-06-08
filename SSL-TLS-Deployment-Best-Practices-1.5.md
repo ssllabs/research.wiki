@@ -37,7 +37,7 @@ Wildcard certificates have their uses, but avoid using them if it means exposing
 
 Select a Certification Authority (CA) that is reliable and serious about its certificate business and security. Consider the following criteria when selecting your CA:
 
-Security posture  
+**Security posture**  
 All CAs undergo regular audits, but some are more serious about security than others. Figuring out which ones are better in this respect is not easy, but one option is to examine their security history, and, more important, how they have reacted to compromises and if they have learned from their mistakes.
 
 Business focus  
