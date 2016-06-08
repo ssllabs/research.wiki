@@ -1,3 +1,22 @@
+SSL/TLS is a deceptively simple technology. It is easy to deploy, and it just
+works--except when it does not. The main problem is that encryption is not
+often easy to deploy _correctly_. To ensure that TLS provides the
+necessary security, system administrators and developers must put extra effort into
+properly configuring their servers and developing their applications.
+
+In 2009, we began our work on [SSL Labs](https://www.ssllabs.com/) because we wanted to
+understand how TLS was used and to remedy the
+lack of easy-to-use TLS tools and documentation. We have achieved some of our goals
+through our global surveys of TLS usage, as well as the online assessment tool, but
+the lack of documentation is still evident. This document is a step toward
+addressing that problem.
+
+Our aim here is to provide clear and concise instructions to help overworked
+administrators and programmers spend the minimum time possible to deploy a secure
+site or web application. In pursuit of clarity, we sacrifice completeness, foregoing
+certain advanced topics. The focus is on advice that is practical and easy to
+follow. For those who want more information, Section 6 gives useful pointers.
+
 1 Private Key and Certificate
 -----------------------------
 
