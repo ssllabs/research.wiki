@@ -19,6 +19,7 @@ Protocol and configuration:
 - TLS v1.2
 - 128-bit cipher suites
 - AEAD cipher suites
+- Cipher suite preference (best possible suite is negotiated)
 - Forward secrecy
 - Strong key exchange
 
