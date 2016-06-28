@@ -22,6 +22,15 @@ Protocol and configuration:
 - Forward secrecy
 - Strong key exchange
 
+Advanced features:
+
+- HTTP Strict Transport Security
+
+Application security:
+
+- No mixed content
+- Secure session cookies
+
 # Part 3: Exceptional Configuration
 
 - HSTS with long duration, included subdomains and preloaded
