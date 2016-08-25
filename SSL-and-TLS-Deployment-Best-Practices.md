@@ -146,7 +146,6 @@ Use the following suite configuration, designed for both RSA and ECDSA keys, as 
     DHE-RSA-AES256-SHA
     DHE-RSA-AES128-SHA256
     DHE-RSA-AES256-SHA256
-    EDH-RSA-DES-CBC3-SHA
 
 > **Note**
 >
