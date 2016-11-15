@@ -45,7 +45,7 @@ For HTTP:
 
 # Part 3: Exceptional Configuration
 
-- HSTS with long duration, included subdomains and preloaded
+- HSTS with long duration (6+ months), included subdomains and preloaded
 - Third-party mixed content is expressly forbidden via CSP
 - Protection against CRIME in place
 
