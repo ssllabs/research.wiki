@@ -76,14 +76,14 @@ Candidates:
 Component classification:
 
 - delight:
-- baseline: expected
+- expected: 
 - obsolete: should not be used when better options are available
 - weak: stronger should not be used
 - insecure: must not be used
 
 ## Classification
 
-- TLS 1.2: baseline
+- TLS 1.2: expected
 - SSLv3: obsolete
 - SSLv2: insecure
 
@@ -92,6 +92,9 @@ Component classification:
 - KX strength < 1024 bits: weak
 - KX strength <= 768 bits: insecure
 - Known DH parameters 10248 bits: weak
+
+- Auth strength < 2048 bits: weak
+- Auth strength < 1024 bits: insecure 
 
 - Ciphers below 128 bits (excluding 3DES): insecure
 - Ciphers that use 64-bit blocks (e.g., 3DES): weak
