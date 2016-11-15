@@ -5,13 +5,13 @@
 - Servers with problems get grades C to F.
 - Severity of a problem strongly influences the grade.
 - Meanings of different grades:
-  - A+ exceptional configuration, security leader
-  - A good configuration
-  - B configuration with minor problems (e.g., weak DH key)
-  - C servers supports obsolete cryptography
-  - D
-  - E
-  - F
+  - A+ - exceptional configuration, security leader
+  - A - good configuration
+  - B - configuration with minor problems (e.g., weak DH key)
+  - C - servers supports obsolete cryptography
+  - D - low-severity problem
+  - E - medium-severity problem
+  - F - high-severity problem
 
 # Part 2: Desired Configuration
 
