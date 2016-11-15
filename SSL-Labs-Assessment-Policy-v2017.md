@@ -45,10 +45,11 @@ For HTTP:
 
 # Part 3: Exceptional Configuration
 
-- Certificate Transparency
-- Must-staple
 - HSTS with long duration, included subdomains and preloaded
 - Third-party mixed content is expressly forbidden via CSP
+
+Candidates:
+- Must-staple
 - HPKP
 
 # Part 4: Problems
