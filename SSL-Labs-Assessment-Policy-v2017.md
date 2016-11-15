@@ -70,12 +70,3 @@ Candidates:
 - DROWN
 - Heartbleed
 
-# Part 5: Performance, Interoperability, and Other
-
-- Private keys not too long
-- Server works with a wide range of clients (without compromising security)
-- Key and certificate sharing
-- Session cache sharing
-- Indicator of performance
-- Indicator of best and worst connection security, in bits
-
