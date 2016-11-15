@@ -1,8 +1,8 @@
 # Part 1: New Grading Approach
 
 - Use the entire A-F range, and A+ for exceptional configuration
-- Reasonably well-configured servers get A+, A-C.
-- Servers with problems get D-F.
+- Reasonably well-configured servers get A+, A, and B.
+- Servers with problems get grades C to F.
 - Severity of a problem strongly influences the grade.
 
 # Part 2: Desired Configuration
