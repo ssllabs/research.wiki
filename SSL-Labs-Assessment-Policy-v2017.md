@@ -26,12 +26,9 @@ Protocol and configuration:
 - Secure renegotiation
 - Session/ticket longevity
 
-Advanced features:
+For HTTP:
 
 - HTTP Strict Transport Security
-
-Application security:
-
 - No mixed content
 - Secure session cookies
 
