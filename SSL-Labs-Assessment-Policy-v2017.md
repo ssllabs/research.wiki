@@ -76,7 +76,7 @@ Candidates:
 Component classification:
 
 - delight:
-- expected: 
+- expected: absence of feature makes the configuration obsolete
 - obsolete: should not be used when better options are available
 - weak: stronger should not be used
 - insecure: must not be used
