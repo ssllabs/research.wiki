@@ -16,7 +16,7 @@
   - T - for a server that doesn't have a publicly trusted certificate
   - M - for a server that doesn't have a valid certificate
 
-# Part 2: Desired Configuration
+# Part 2: Baseline Configuration
 
 Key and certificate:
 
