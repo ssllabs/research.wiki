@@ -12,6 +12,9 @@
   - D - low-severity problem
   - E - medium-severity problem
   - F - high-severity problem
+- Additional grades:
+  - T - for a server that doesn't have a publicly trusted certificate
+  - M - for a server that doesn't have a valid certificate
 
 # Part 2: Desired Configuration
 
