@@ -94,10 +94,14 @@ Component classification:
  - Known DH parameters 10248 bits: weak
 
  - Auth strength < 2048 bits: weak
- - Auth strength < 1024 bits: insecure 
+ - Auth strength < 1024 bits: insecure
+ - Cert signature SHA1: weak
+ - Cert signature MD5, MD2: insecure
 
  - Ciphers below 128 bits (excluding 3DES): insecure
  - Ciphers that use 64-bit blocks (e.g., 3DES): weak
  - RC4: insecure
  - Anonymous suites: insecure
  - CBC suites: obsolete
+
+ - Secure renegotiation not supported: obsolete
