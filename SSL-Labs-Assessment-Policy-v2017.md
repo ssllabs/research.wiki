@@ -83,21 +83,21 @@ Component classification:
 
 ## Classification
 
-- TLS 1.2: expected
-- SSLv3: obsolete
-- SSLv2: insecure
+ - TLS 1.2: expected
+ - SSLv3: obsolete
+ - SSLv2: insecure
 
-- RSA key exchange (no forward secrecy): weak
-- KX strength < 2048 bits: obsolete
-- KX strength < 1024 bits: weak
-- KX strength <= 768 bits: insecure
-- Known DH parameters 10248 bits: weak
+ - RSA key exchange (no forward secrecy): weak
+ - KX strength < 2048 bits: obsolete
+ - KX strength < 1024 bits: weak
+ - KX strength <= 768 bits: insecure
+ - Known DH parameters 10248 bits: weak
 
-- Auth strength < 2048 bits: weak
-- Auth strength < 1024 bits: insecure 
+ - Auth strength < 2048 bits: weak
+ - Auth strength < 1024 bits: insecure 
 
-- Ciphers below 128 bits (excluding 3DES): insecure
-- Ciphers that use 64-bit blocks (e.g., 3DES): weak
-- RC4: insecure
-- Anonymous suites: insecure
-- CBC suites: obsolete
+ - Ciphers below 128 bits (excluding 3DES): insecure
+ - Ciphers that use 64-bit blocks (e.g., 3DES): weak
+ - RC4: insecure
+ - Anonymous suites: insecure
+ - CBC suites: obsolete
