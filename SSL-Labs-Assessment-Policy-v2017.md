@@ -52,6 +52,7 @@ For HTTP:
 Candidates:
 - Must-staple
 - HPKP
+- TLS 1.3
 
 # Part 4: Problems
 
