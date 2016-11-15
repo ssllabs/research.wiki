@@ -47,6 +47,7 @@ For HTTP:
 
 - HSTS with long duration, included subdomains and preloaded
 - Third-party mixed content is expressly forbidden via CSP
+- Protection against CRIME in place
 
 Candidates:
 - Must-staple
