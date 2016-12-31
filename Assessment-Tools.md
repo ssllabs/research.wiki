@@ -28,4 +28,5 @@ This page contains links to available SSL assessment tools.
 * [How's My SSL?](https://www.howsmyssl.com/)
 * [Janusz Dziemidowicz's TLS client information](https://tlsinfo.nails.eu.org/)
 * [Mike's Toolbox](https://www.mikestoolbox.net/)
+* [suche.org Client Test (incl TLSv1.3 Information)](https://suche.org/sslClientInfo)
 * [**SSL Labs Client Test**](https://www.ssllabs.com/ssltest/viewMyClient.html)
