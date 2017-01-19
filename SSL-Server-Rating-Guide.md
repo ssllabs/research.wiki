@@ -14,14 +14,14 @@ Our approach consists of four steps:
 3. We combine the category scores into an overall score (expressed as a number between 0 and 100). A zero in any category will push the overall score to zero. Then, a letter grade is calculated, using the table below.
 4. We then apply a series of rules (documented in the Changes section) to handle some aspects of server configuration that cannot be expressed via numerical scoring. Most rules will reduce the grade (to A-, B, C, D, E, or F) if they encounter an unwanted feature. Some rules will increase the grade (to A+), to reward exceptional configurations.
 
-**TABLE** Letter grade translation
-Numerical Score	Grade
-score >= 80	A
-score >= 65	B
-score >= 50	C
-score >= 35	D
-score >= 20	E
-score < 20	F
+**Table 1. Letter grade translation**
+|Numerical Score|Grade|
+|score >= 80|A|
+|score >= 65|B|
+|score >= 50|C|
+|score >= 35|D|
+|score >= 20|E|
+|score < 20|F|
 
 Our methodology was initially designed to be simple and straightforward, but has, unfortunately, gotten more complicated over time. This document has not been fully updated to reflect the changes. In the next major version, we will start afresh, aiming to go back to the original simplicity.
 
