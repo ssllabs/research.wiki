@@ -117,10 +117,12 @@ Key or DH parameter strength >= 4096 bits (e.g., 4096)	100%
 ### Cipher Strength
 
 To break a communication session, an attacker can attempt to break the symmetric cipher used for the bulk of the communication. A stronger cipher allows for stronger encryption and thus increases the effort needed to break it. Because a server can support ciphers of varying strengths, we arrived at a scoring system that penalizes the use of weak ciphers. To calculate the score for this category, we follow this algorithm: 
-Start with the score of the strongest cipher.
-Add the score of the weakest cipher.
-Divide the total by 2.
-Cipher strength rating guide
+
+ 1. Start with the score of the strongest cipher.
+ 2. Add the score of the weakest cipher.
+ 3. Divide the total by 2.
+
+**TABLE** Cipher strength rating guide
 Cipher strength	Score
 0 bits (no encryption)	0%
 < 128 bits (e.g., 40, 56)	20%
