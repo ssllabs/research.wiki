@@ -89,15 +89,15 @@ First, we look at the protocols supported by an SSL server. For example, both SS
  2. Add the score of the worst protocol.
  3. Divide the total by 2.
 
-** Table 3. Protocol support rating guide**
+**Table 3. Protocol support rating guide**
 
 |Protocol|Score|
 |--------|-----|
-|SSL 2.0|0%|
-|SSL 3.0	|80%|
-|TLS 1.0	|90%|
-|TLS 1.1	|95%|
-|TLS 1.2|100%|
+|SSL 2.0 |0%   |
+|SSL 3.0	 |80%  |
+|TLS 1.0	 |90%  |
+|TLS 1.1	 |95%  |
+|TLS 1.2 |100% |
 
 ### Key Exchange
 
@@ -130,12 +130,13 @@ To break a communication session, an attacker can attempt to break the symmetric
  2. Add the score of the weakest cipher.
  3. Divide the total by 2.
 
-**TABLE** Cipher strength rating guide
-Cipher strength	Score
-0 bits (no encryption)	0%
-< 128 bits (e.g., 40, 56)	20%
-< 256 bits (e.g., 128, 168)	80%
->= 256 bits (e.g., 256)	100%
+**Table 5. Cipher strength rating guide**
+|Cipher strength|	Score|
+|---------------|------------|
+|0 bits (no encryption)|	0%|
+|< 128 bits (e.g., 40, 56)|	20%|
+|< 256 bits (e.g., 128, 168)|	80%|
+|>= 256 bits (e.g., 256)	100%|
 
 ## SSL Configuration Advice
 
