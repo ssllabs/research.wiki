@@ -122,58 +122,70 @@ The configuration advice from the original document has been superseded by a sta
 
 ## Changes
 
-We are planning to release a completely new version of the rating guide in Q1 2015, building on what we have learned from the current version. In the meantime, we are making small revisions in order to react to the threats as they come and go.
+We are planning to release a completely new version of the rating guide in Q1 2017, building on what we have learned from the current version. In the meantime, we are making small revisions in order to react to the threats as they come and go.
 
 ### Changes in 2009c (7 February 2013)
 Changes to the grading criteria:
-SSL 2.0 is not allowed (F). 
-Insecure renegotiation is not allowed (F). 
-Vulnerability to the BEAST attack caps the grade at B. 
-Vulnerability to the CRIME attack caps the grade at B. 
-The test results no longer show the numerical score (0-100) because we have realized that the letter grade (A-F) is more useful.
+ * SSL 2.0 is not allowed (F). 
+ * Insecure renegotiation is not allowed (F). 
+ * Vulnerability to the BEAST attack caps the grade at B. 
+ * Vulnerability to the CRIME attack caps the grade at B. 
+ * The test results no longer show the numerical score (0-100) because we have realized that the letter grade (A-F) is more useful.
 In addition, we've taken the opportunity to remove the old configuration advice, directing the readers to our SSL/TLS Deployment Best Practices document instead.
 
 ### Changes in 2009d (9 September 2013)
 
-No longer require server-side mitigation for the BEAST attack.
+* No longer require server-side mitigation for the BEAST attack.
 
 ### Changes in 2009e (21 January 2014)
 
-Support for TLS 1.2 is now required to get the A grade. Without, the grade is capped a B.
-Keys below 2048 bits (e.g., 1024) are now considered weak, and the grade capped at B.
-Keys under 1024 bits are now considered insecure (F).
-This version introduces warnings as part of rating criteria. In most cases, warnings are about issues that do not yet affect the grade, but likely will in the future. Server administrators are advised to correct the warnings as soon as possible.
-Warning: RC4 is used with TLS 1.1 or newer protocol. Because RC4 is weak, the only reason to use it is to mitigate the BEAST attack. For some, BEAST is still a threat. Because TLS 1.1 and newer are not vulnerable to BEAST, there is no reason to use RC4 with them.
-Warning: No support for Forward Security.
-Warning: Secure renegotiation is not supported.
-New grade A- is introduced for servers with generally good configuration that have one or more warnings.
-New grade A+ is introduced for servers with exceptional configurations. At the moment, this grade is awarded to servers with good configuration, no warnings, and HTTP Strict Transport Security support with a max-age of at least 6 months.
-MD5 certificate signatures are now considered insecure (F).
-Clarified that insecure certificate signatures affect the certificate score. This has always been the case for MD2.
-Clarified that the strength of DHE and ECDHE parameters affects key exchange scoring. This has always been the case, but previous revisions of the text were not clear about it.
+* Support for TLS 1.2 is now required to get the A grade. Without, the grade is capped a B.
+* Keys below 2048 bits (e.g., 1024) are now considered weak, and the grade capped at B.
+* Keys under 1024 bits are now considered insecure (F).
+* This version introduces warnings as part of rating criteria. In most cases, warnings are about issues that do not yet affect the grade, but likely will in the future. Server administrators are advised to correct the warnings as soon as possible.
+* Warning: RC4 is used with TLS 1.1 or newer protocol. Because RC4 is weak, the only reason to use it is to mitigate the BEAST attack. For some, BEAST is still a threat. Because TLS 1.1 and newer are not vulnerable to BEAST, there is no reason to use RC4 with them.
+* Warning: No support for Forward Security.
+* Warning: Secure renegotiation is not supported.
+* New grade A- is introduced for servers with generally good configuration that have one or more warnings.
+* New grade A+ is introduced for servers with exceptional configurations. At the moment, this grade is awarded to servers with good configuration, no warnings, and HTTP Strict Transport Security support with a max-age of at least 6 months.
+* MD5 certificate signatures are now considered insecure (F).
+* Clarified that insecure certificate signatures affect the certificate score. This has always been the case for MD2.
+* Clarified that the strength of DHE and ECDHE parameters affects key exchange scoring. This has always been the case, but previous revisions of the text were not clear about it.
 
 ### Changes in 2009f (4 September 2014)
 
  * Don’t award A+ to servers that use SHA1 certificates.
 
 ### Changes in 2009g (15 October 2014)
+
  * Cap to C if vulnerable to POODLE.
-Note: POODLE TLS is treated as a patchable and exploitable vulnerability, which means it gets an F.
-Changes in 2009h (30 October 2014)
-Don’t award A+ to servers that don’t support TLS_FALLBACK_SCSV.
-Cap to B if SSL 3 is supported.
-Changes in 2009i (8 December 2014)
-Cap to B if RC4 is supported.
-Cap to B if the chain is incomplete.
-Fail servers that have SSL3 as their best protocol.
-Changes in 2009j (20 May 2015)
-Cap to B if using weak DH parameters (less than 2048 bits).
-Increase CRIME penalty to C (was B).
-Cap to C if RC4 is used with TLS 1.1+.
-Cap to C if not supporting TLS 1.2.
+ * Note: POODLE TLS is treated as a patchable and exploitable vulnerability, which means it gets an F.
+
+### Changes in 2009h (30 October 2014)
+
+ * Don’t award A+ to servers that don’t support TLS_FALLBACK_SCSV.
+ * Cap to B if SSL 3 is supported.
+ * Changes in 2009i (8 December 2014)
+ * Cap to B if RC4 is supported.
+ * Cap to B if the chain is incomplete.
+ * Fail servers that have SSL3 as their best protocol.
+
+### Changes in 2009j (20 May 2015)
+
+ * Cap to B if using weak DH parameters (less than 2048 bits).
+ * Increase CRIME penalty to C (was B).
+ * Cap to C if RC4 is used with TLS 1.1+.
+ * Cap to C if not supporting TLS 1.2.
 
 ### Changes in 2009k (14 October 2015)
+
 * Fail servers that support only RC4 suites.
+
+### Changes in 2009k (18 January 2017)
+
+* Introduce a penalty (C) for using 3DES with TLS 1.2.
+* SHA1 certificates are now longer trusted (T)
+* Introduce an explicit penalty for using cipher suites weaker than 112 bits. This was necessary to address a flaw in the algorithm that didn't sufficiently penalize these weak suites.
 
 ## About SSL
 
