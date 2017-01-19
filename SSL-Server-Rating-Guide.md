@@ -120,6 +120,7 @@ The key exchange phase serves two functions. One is to perform authentication, a
 |Key or DH parameter strength >= 4096 bits (e.g., 4096)|	100%|
 
 > **Note**
+>
 > For suites that rely on DHE or ECDHE key exchange, the strength of DH parameters is taken into account when determining the strength of the handshake as a whole. Many servers that support DHE use DH parameters that provide 1024 bits of security. On such servers, the strength of the key exchange will never go above 1024 bits, even if the private key is stronger (usually 2048 bits).
 
 ### Cipher Strength
