@@ -205,7 +205,7 @@ In addition, we've taken the opportunity to remove the old configuration advice,
 
 * Fail servers that support only RC4 suites.
 
-### Changes in 2009k (19 January 2017)
+### Changes in 2009l (19 January 2017)
 
 * Introduce a penalty (C) for using 3DES with TLS 1.2.
 * SHA1 certificates are now longer trusted (T).
