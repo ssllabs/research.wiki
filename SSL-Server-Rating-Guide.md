@@ -1,4 +1,4 @@
-version 2009k (14 October 2015)
+Version 2009l (19 January 2017)
 
 The Secure Sockets Layer (SSL) protocol is a standard for encrypted network communication. We feel that there is surprisingly little attention paid to how SSL is configured, given its widespread usage. SSL is relatively easy to use, but it does have its traps. This guide aims to establish a straightforward assessment methodology, allowing administrators to assess SSL server configuration confidently without the need to become SSL experts.
 
@@ -181,11 +181,12 @@ In addition, we've taken the opportunity to remove the old configuration advice,
 
 * Fail servers that support only RC4 suites.
 
-### Changes in 2009k (18 January 2017)
+### Changes in 2009k (19 January 2017)
 
 * Introduce a penalty (C) for using 3DES with TLS 1.2.
 * SHA1 certificates are now longer trusted (T)
 * Introduce an explicit penalty for using cipher suites weaker than 112 bits. This was necessary to address a flaw in the algorithm that didn't sufficiently penalize these weak suites.
+* Moved this document to the Wiki.
 
 ## About SSL
 
