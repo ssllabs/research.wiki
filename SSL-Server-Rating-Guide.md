@@ -1,4 +1,4 @@
-**Version 2009l (19 January 2017)**
+**Version 2009n (19 January 2017)**
 
 The Secure Sockets Layer (SSL) protocol is a standard for encrypted network communication. We feel that there is surprisingly little attention paid to how SSL is configured, given its widespread usage. SSL is relatively easy to use, but it does have its traps. This guide aims to establish a straightforward assessment methodology, allowing administrators to assess SSL server configuration confidently without the need to become SSL experts.
 
@@ -205,7 +205,18 @@ In addition, we've taken the opportunity to remove the old configuration advice,
 
 * Fail servers that support only RC4 suites.
 
-### Changes in 2009l (19 January 2017)
+### Changes in 2009l (4 March 2016)
+
+ * RSA exponent 1 considered insecure.
+ * Hosts that have HPKP issues can't have A+.
+ * Servers that support SSLv2 but don't have any cipher suites enabled now also get an F. Related: CVE-2015-3197
+ * DROWN. Vulnerable servers get an F.
+
+### Changes in 2009m
+
+ * If vulnerable to CVE-2016-2107 it will be given F.
+
+### Changes in 2009n (19 January 2017)
 
 * Introduce a penalty (C) for using 3DES with TLS 1.2.
 * SHA1 certificates are now longer trusted (T).
