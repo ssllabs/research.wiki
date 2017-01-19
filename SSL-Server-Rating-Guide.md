@@ -184,7 +184,7 @@ In addition, we've taken the opportunity to remove the old configuration advice,
 ### Changes in 2009k (19 January 2017)
 
 * Introduce a penalty (C) for using 3DES with TLS 1.2.
-* SHA1 certificates are now longer trusted (T)
+* SHA1 certificates are now longer trusted (T).
 * Introduce an explicit penalty for using cipher suites weaker than 112 bits. This was necessary to address a flaw in the algorithm that didn't sufficiently penalize these weak suites.
 * Moved this document to the SSL Labs wiki on GitHub.
 
