@@ -71,11 +71,13 @@ For these reasons, any of the following certificate issues immediately result in
 
 SSL is a complex hybrid protocol with support for many features across several phases of operation. To account for the complexity, we rate the configuration of an SSL server in three categories, as displayed in . We calculate the final score as a combination of the scores in the individual categories, as described in the “Methodology Overview” section.
 
-**TABLE** Criteria categories
-Category	Score
-Protocol support	30%
-Key exchange	30%
-Cipher strength	40%
+**Table 2. Criteria categories**
+
+|---------------|-----|
+|Category	|Score|
+|Protocol support	|30%|
+|Key exchange	|30%|
+|Cipher strength	|40%|
 
 The sections that follow explain the rating system for each of the categories.
 
