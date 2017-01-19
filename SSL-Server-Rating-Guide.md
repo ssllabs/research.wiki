@@ -73,8 +73,8 @@ SSL is a complex hybrid protocol with support for many features across several p
 
 **Table 2. Criteria categories**
 
-|---------------|-----|
 |Category	|Score|
+|---------------|-----|
 |Protocol support	|30%|
 |Key exchange	|30%|
 |Cipher strength	|40%|
@@ -89,13 +89,14 @@ First, we look at the protocols supported by an SSL server. For example, both SS
  2. Add the score of the worst protocol.
  3. Divide the total by 2.
 
-**TABLE** Protocol support rating guide
-Protocol	Score
-SSL 2.0	0%
-SSL 3.0	80%
-TLS 1.0	90%
-TLS 1.1	95%
-TLS 1.2	100%
+** Table 3. Protocol support rating guide*
+|Protocol|Score|
+|--------|-----|
+|SSL 2.0|0%|
+|SSL 3.0	|80%|
+|TLS 1.0	|90%|
+|TLS 1.1	|95%|
+|TLS 1.2|100%|
 
 ### Key Exchange
 
