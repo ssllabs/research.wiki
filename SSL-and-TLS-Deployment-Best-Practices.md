@@ -144,9 +144,7 @@ Use the following suite configuration, designed for both RSA and ECDSA keys, as 
 
 > **Note**
 >
-> This example configuration uses nonstandard suite names required by OpenSSL. For deployment in other environments (e.g., IIS), you'll need to use the standard TLS suite names.[1]
-
-> Those corresponding names (as obtained from Java 8's supported cipher suite list):
+> This example configuration uses nonstandard suite names required by OpenSSL. For deployment in other environments (e.g., IIS), you'll need to use the standard TLS suite names as below.
 >
     TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256
     TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384
