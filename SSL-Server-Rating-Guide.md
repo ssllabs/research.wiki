@@ -48,7 +48,8 @@ The first version of this guide was written by Ivan Ristic, and subsequently enh
 
 ## Certificate Inspection
 
-Server certificate is often the weakest point of an SSL server configuration. A certificate that is not trusted (i.e., is not ultimately signed by a well-known certificate authority) fails to prevent man-in-the-middle (MITM) attacks and renders SSL effectively useless. A certificate that is incorrect in some other way (e.g., a certificate that has expired) erodes trust and, in the long term, jeopardizes the security of the Internet as a whole. 
+Server certificate is often the weakest point of an SSL server configuration. A certificate that is not trusted (i.e., is not ultimately signed by a well-known certificate authority) fails to prevent man-in-the-middle (MITM) attacks and renders SSL effectively useless. A certificate that is incorrect in some other way (e.g., a certificate that has expired) erodes trust and, in the long term, jeopardizes the security of the Internet as a whole.
+
 For these reasons, any of the following certificate issues immediately result in a zero score:
 
  * Domain name mismatch
@@ -67,20 +68,24 @@ For these reasons, any of the following certificate issues immediately result in
 ## Scoring
 
 SSL is a complex hybrid protocol with support for many features across several phases of operation. To account for the complexity, we rate the configuration of an SSL server in three categories, as displayed in . We calculate the final score as a combination of the scores in the individual categories, as described in the “Methodology Overview” section.
-Criteria categories
+
+**TABLE** Criteria categories
 Category	Score
 Protocol support	30%
 Key exchange	30%
 Cipher strength	40%
+
 The sections that follow explain the rating system for each of the categories.
 
 ### Protocol Support
 
 First, we look at the protocols supported by an SSL server. For example, both SSL 2.0 and SSL 3.0 have known weaknesses. Because a server can support several protocols, we use the following algorithm to arrive to the final score:
-Start with the score of the best protocol.
-Add the score of the worst protocol.
-Divide the total by 2.
-Protocol support rating guide
+
+ 1. Start with the score of the best protocol.
+ 2. Add the score of the worst protocol.
+ 3. Divide the total by 2.
+
+**TABLE** Protocol support rating guide
 Protocol	Score
 SSL 2.0	0%
 SSL 3.0	80%
@@ -91,9 +96,11 @@ TLS 1.2	100%
 ### Key Exchange
 
 The key exchange phase serves two functions. One is to perform authentication, allowing at least one party to verify the identity of the other party. The other is to ensure the safe generation and exchange of the secret keys that will be used during the remainder of the session. The weaknesses in the key exchange phase affect the session in two ways:
-Key exchange without authentication allows an active attacker to perform a MITM attack, gaining access to the complete communication channel.
-Most servers also rely on public cryptography for the key exchange. Thus. the stronger the server’s private key, the more difficult it is to break the key exchange phase. A weak key, or an exchange procedure that uses only a part of the key (the so-called exportable key exchanges), can result in a weak key exchange phase that makes the per-session secret keys easier to compromise. Some servers use key exchange mechanisms that do not depend on the private key (the key is still used for authentication). Two popular algorithms are the ephemeral Diffie-Hellman key exchange (DHE) and its Elliptic Crypto variation ECDHE. If a separate key exchange mechanism is used, the overall strength will depend on its strength and the strength of the private key.
-Key exchange rating guide
+
+ * Key exchange without authentication allows an active attacker to perform a MITM attack, gaining access to the complete communication channel.
+ * Most servers also rely on public cryptography for the key exchange. Thus. the stronger the server’s private key, the more difficult it is to break the key exchange phase. A weak key, or an exchange procedure that uses only a part of the key (the so-called exportable key exchanges), can result in a weak key exchange phase that makes the per-session secret keys easier to compromise. Some servers use key exchange mechanisms that do not depend on the private key (the key is still used for authentication). Two popular algorithms are the ephemeral Diffie-Hellman key exchange (DHE) and its Elliptic Crypto variation ECDHE. If a separate key exchange mechanism is used, the overall strength will depend on its strength and the strength of the private key.
+
+**TABLE** Key exchange rating guide
 Key exchange aspect	Score
 Weak key (Debian OpenSSL flaw)	0%
 Anonymous key exchange (no authentication)	0%
@@ -103,7 +110,9 @@ Key or DH parameter strength < 1024 bits (e.g., 512)	40%
 Key or DH parameter strength < 2048 bits (e.g., 1024)	80%
 Key or DH parameter strength < 4096 bits (e.g., 2048)	90%
 Key or DH parameter strength >= 4096 bits (e.g., 4096)	100%
-For suites that rely on DHE or ECDHE key exchange, the strength of DH parameters is taken into account when determining the strength of the handshake as a whole. Many servers that support DHE use DH parameters that provide 1024 bits of security. On such servers, the strength of the key exchange will never go above 1024 bits, even if the private key is stronger (usually 2048 bits).
+
+> **Note**
+> For suites that rely on DHE or ECDHE key exchange, the strength of DH parameters is taken into account when determining the strength of the handshake as a whole. Many servers that support DHE use DH parameters that provide 1024 bits of security. On such servers, the strength of the key exchange will never go above 1024 bits, even if the private key is stronger (usually 2048 bits).
 
 ### Cipher Strength
 
