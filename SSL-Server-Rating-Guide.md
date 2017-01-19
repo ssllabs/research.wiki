@@ -73,11 +73,11 @@ SSL is a complex hybrid protocol with support for many features across several p
 
 **Table 2. Criteria categories**
 
-|Category	|Score|
-|---------------|-----|
-|Protocol support	|30%|
-|Key exchange	|30%|
-|Cipher strength	|40%|
+|Category	 |Score|
+|----------------|-----|
+|Protocol support|30%  |
+|Key exchange	 |30%  |
+|Cipher strength	 |40%  |
 
 The sections that follow explain the rating system for each of the categories.
 
@@ -89,7 +89,8 @@ First, we look at the protocols supported by an SSL server. For example, both SS
  2. Add the score of the worst protocol.
  3. Divide the total by 2.
 
-** Table 3. Protocol support rating guide*
+** Table 3. Protocol support rating guide**
+
 |Protocol|Score|
 |--------|-----|
 |SSL 2.0|0%|
@@ -105,16 +106,18 @@ The key exchange phase serves two functions. One is to perform authentication, a
  * Key exchange without authentication allows an active attacker to perform a MITM attack, gaining access to the complete communication channel.
  * Most servers also rely on public cryptography for the key exchange. Thus. the stronger the server’s private key, the more difficult it is to break the key exchange phase. A weak key, or an exchange procedure that uses only a part of the key (the so-called exportable key exchanges), can result in a weak key exchange phase that makes the per-session secret keys easier to compromise. Some servers use key exchange mechanisms that do not depend on the private key (the key is still used for authentication). Two popular algorithms are the ephemeral Diffie-Hellman key exchange (DHE) and its Elliptic Crypto variation ECDHE. If a separate key exchange mechanism is used, the overall strength will depend on its strength and the strength of the private key.
 
-**TABLE** Key exchange rating guide
-Key exchange aspect	Score
-Weak key (Debian OpenSSL flaw)	0%
-Anonymous key exchange (no authentication)	0%
-Key or DH parameter strength < 512 bits	20%
-Exportable key exchange (limited to 512 bits)	40%
-Key or DH parameter strength < 1024 bits (e.g., 512)	40%
-Key or DH parameter strength < 2048 bits (e.g., 1024)	80%
-Key or DH parameter strength < 4096 bits (e.g., 2048)	90%
-Key or DH parameter strength >= 4096 bits (e.g., 4096)	100%
+** Table 4. Key exchange rating guide**
+
+|Key exchange aspect|Score|
+|-------------------|-----|
+|Weak key (Debian OpenSSL flaw)|0%|
+|Anonymous key exchange (no authentication)|	0%|
+|Key or DH parameter strength < 512 bits	|20%|
+|Exportable key exchange (limited to 512 bits)|	40%|
+|Key or DH parameter strength < 1024 bits (e.g., 512)|	40%|
+|Key or DH parameter strength < 2048 bits (e.g., 1024)|	80%|
+|Key or DH parameter strength < 4096 bits (e.g., 2048)|	90%|
+|Key or DH parameter strength >= 4096 bits (e.g., 4096)|	100%|
 
 > **Note**
 > For suites that rely on DHE or ECDHE key exchange, the strength of DH parameters is taken into account when determining the strength of the handshake as a whole. Many servers that support DHE use DH parameters that provide 1024 bits of security. On such servers, the strength of the key exchange will never go above 1024 bits, even if the private key is stronger (usually 2048 bits).
