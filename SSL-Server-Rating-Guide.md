@@ -209,10 +209,9 @@ In addition, we've taken the opportunity to remove the old configuration advice,
 
  * Detect when RSA exponent 1 is used. This is insecure and gets an F.
  * Hosts that have HPKP issues can't have A+.
- * Servers that support SSLv2 but don't have any cipher suites enabled now also get an F. Related: CVE-2015-3197 (SSLv2 doesn't block disabled ciphers).
  * Added DROWN testing. Vulnerable servers get an F.
 
-### Changes in 2009m
+### Changes in 2009m (6 June 2016)
 
  * If vulnerable to CVE-2016-2107 (Padding oracle in AES-NI CBC MAC check) it will be given F.
 
