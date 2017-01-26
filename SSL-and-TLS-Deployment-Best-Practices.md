@@ -146,9 +146,9 @@ Use the following suite configuration, designed for both RSA and ECDSA keys, as 
 
 > **Warning**
 >
-> We recommend that you always first test your TLS configuration changes in your staging environment, transferring them to production only when certain that they will work as expected. Please note that not all systems will support all the suites listed below.
+> We recommend that you always first test your TLS configuration in a staging environment, transferring the changes to the production environment only when certain that everything works as expected. Please note that the above is a generic list and that not all systems (especially the older ones) support all the suites. That's why it's important to test first.
 
-The above example configuration uses standard TLS suite names. Some platforms use nonstandard names; please refer to the documentation for more details. For example, the following suite names would be used with OpenSSL:
+The above example configuration uses standard TLS suite names. Some platforms use nonstandard names; please refer to the documentation for your platform for more details. For example, the following suite names would be used with OpenSSL:
 
     ECDHE-ECDSA-AES128-GCM-SHA256
     ECDHE-ECDSA-AES256-GCM-SHA384
