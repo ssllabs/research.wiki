@@ -144,12 +144,12 @@ Use the following suite configuration, designed for both RSA and ECDSA keys, as 
     TLS_DHE_RSA_WITH_AES_128_CBC_SHA256
     TLS_DHE_RSA_WITH_AES_256_CBC_SHA256
 
-    
+> **Warning**
+>
+> We recommend that you always first test your TLS configuration changes in your staging environment, transferring them to production only when certain that they will work as expected. Please note that not all systems will support all the suites listed below.
 
-> **Note**
->
-> The above example configuration uses standard TLS suite names. Some platforms use nonstandard names; please refer to the documentation for more details. For example, the following suite names would be used with OpenSSL:
->
+The above example configuration uses standard TLS suite names. Some platforms use nonstandard names; please refer to the documentation for more details. For example, the following suite names would be used with OpenSSL:
+
     ECDHE-ECDSA-AES128-GCM-SHA256
     ECDHE-ECDSA-AES256-GCM-SHA384
     ECDHE-ECDSA-AES128-SHA
