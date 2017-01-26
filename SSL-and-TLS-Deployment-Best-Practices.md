@@ -123,29 +123,6 @@ There are several obsolete cryptographic primitives that *must* be avoided:
 
 Use the following suite configuration, designed for both RSA and ECDSA keys, as your starting point:
 
-    ECDHE-ECDSA-AES128-GCM-SHA256
-    ECDHE-ECDSA-AES256-GCM-SHA384
-    ECDHE-ECDSA-AES128-SHA
-    ECDHE-ECDSA-AES256-SHA
-    ECDHE-ECDSA-AES128-SHA256
-    ECDHE-ECDSA-AES256-SHA384
-    ECDHE-RSA-AES128-GCM-SHA256
-    ECDHE-RSA-AES256-GCM-SHA384
-    ECDHE-RSA-AES128-SHA
-    ECDHE-RSA-AES256-SHA
-    ECDHE-RSA-AES128-SHA256
-    ECDHE-RSA-AES256-SHA384
-    DHE-RSA-AES128-GCM-SHA256
-    DHE-RSA-AES256-GCM-SHA384
-    DHE-RSA-AES128-SHA
-    DHE-RSA-AES256-SHA
-    DHE-RSA-AES128-SHA256
-    DHE-RSA-AES256-SHA256
-
-> **Note**
->
-> This example configuration uses nonstandard suite names required by OpenSSL. For deployment in other environments (e.g., IIS), you'll need to use the standard TLS suite names as below.
->
     TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256
     TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384
     TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA
@@ -166,6 +143,31 @@ Use the following suite configuration, designed for both RSA and ECDSA keys, as 
     TLS_DHE_RSA_WITH_AES_256_CBC_SHA
     TLS_DHE_RSA_WITH_AES_128_CBC_SHA256
     TLS_DHE_RSA_WITH_AES_256_CBC_SHA256
+
+    
+
+> **Note**
+>
+> The above example configuration uses standard TLS suite names. Some platforms use nonstandard names; please refer to the documentation for more details. For example, the following suite names would be used with OpenSSL:
+>
+    ECDHE-ECDSA-AES128-GCM-SHA256
+    ECDHE-ECDSA-AES256-GCM-SHA384
+    ECDHE-ECDSA-AES128-SHA
+    ECDHE-ECDSA-AES256-SHA
+    ECDHE-ECDSA-AES128-SHA256
+    ECDHE-ECDSA-AES256-SHA384
+    ECDHE-RSA-AES128-GCM-SHA256
+    ECDHE-RSA-AES256-GCM-SHA384
+    ECDHE-RSA-AES128-SHA
+    ECDHE-RSA-AES256-SHA
+    ECDHE-RSA-AES128-SHA256
+    ECDHE-RSA-AES256-SHA384
+    DHE-RSA-AES128-GCM-SHA256
+    DHE-RSA-AES256-GCM-SHA384
+    DHE-RSA-AES128-SHA
+    DHE-RSA-AES256-SHA
+    DHE-RSA-AES128-SHA256
+    DHE-RSA-AES256-SHA256
 
 
 ### 2.4 Select Best Cipher Suites
