@@ -218,7 +218,7 @@ In addition, we've taken the opportunity to remove the old configuration advice,
 ### Changes in 2009n (19 January 2017)
 
 * With this revision we introduced an early warning system about grade changes. From now on we will list two dates; one when we started warning about the new grade and (to be added later), when the new grading becomes effective.
-* Introduce a penalty (C) for using 3DES (and other ciphers with block sizes of 64 bits) with TLS 1.1+.
+* Introduce a penalty (C) for using 3DES (and other ciphers with block sizes of 64 bits) with TLS 1.1+. (Note: For a period of time this document incorrectly stated that the penalty applies only to TLS 1.2.)
 * SHA1 certificates are now longer trusted (T).
 * Introduce an explicit penalty for using cipher suites weaker than 112 bits. This was necessary to address a flaw in the algorithm that didn't sufficiently penalize these weak suites.
 * Moved this document to the SSL Labs wiki on GitHub.
