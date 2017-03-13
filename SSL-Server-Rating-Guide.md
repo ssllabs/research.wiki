@@ -189,7 +189,9 @@ In addition, we've taken the opportunity to remove the old configuration advice,
 
  * Don’t award A+ to servers that don’t support TLS_FALLBACK_SCSV.
  * Cap to B if SSL 3 is supported.
- * Changes in 2009i (8 December 2014)
+
+### Changes in 2009i (8 December 2014)
+
  * Cap to B if RC4 is supported.
  * Cap to B if the chain is incomplete.
  * Fail servers that have SSL3 as their best protocol.
