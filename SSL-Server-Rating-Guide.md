@@ -164,6 +164,8 @@ In addition, we've taken the opportunity to remove the old configuration advice,
 ### Changes in 2009e (21 January 2014)
 
 * Support for TLS 1.2 is now required to get the A grade. Without, the grade is capped a B.
+* If vulnerable to the Heartbleed attack, it will be given F.
+* If vulnerable to the OpenSSL CVE-2014-0224 vulnerability, it will be given F.
 * Keys below 2048 bits (e.g., 1024) are now considered weak, and the grade capped at B.
 * Keys under 1024 bits are now considered insecure (F).
 * This version introduces warnings as part of rating criteria. In most cases, warnings are about issues that do not yet affect the grade, but likely will in the future. Server administrators are advised to correct the warnings as soon as possible.
@@ -195,6 +197,8 @@ In addition, we've taken the opportunity to remove the old configuration advice,
  * Cap to B if RC4 is supported.
  * Cap to B if the chain is incomplete.
  * Fail servers that have SSL3 as their best protocol.
+ * If using insecure DH parameters (less than 1024 bits) grade will be set to F.
+ * If using export suites grade will be set to F.
 
 ### Changes in 2009j (20 May 2015)
 
