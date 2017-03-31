@@ -1,4 +1,4 @@
-**Version 1.5 (8 June 2016)**
+**Version 1.6-draft (31 March 2017)**
 
 SSL/TLS is a deceptively simple technology. It is easy to deploy, and it just
 works--except when it does not. The main problem is that encryption is not
@@ -66,7 +66,7 @@ Select a Certification Authority (CA) that is reliable and serious about its cer
 
 > **Note**
 >
-> For best results, deploy new certificates to production about one week after getting them from your CA. This practice *(1)* helps avoid certificate warnings for some users who don't have the correct time on their computers and *(2)* helps avoid failed revocation checks with CAs who need extra time to propagate new certificates to their OCSP responders.
+> For best results, acquire your certificates well in advance and at least one week before deploying them to production. This practice (1) helps avoid certificate warnings for some users who don't have the correct time on their computers and (2) helps avoid failed revocation checks with CAs who need extra time to propagate new certificates as valid to their OCSP responders. Over time, try to extend this "warm-up" period to 1-3 months. Similarly, don't wait until your certificates are about to expire to replacing them. Leaving an extra several months there would similarly help with people whose clocks are incorrect in the other direction.
 
 ### 1.5 Use Strong Certificate Signature Algorithms
 
