@@ -2,7 +2,7 @@ This page contains links to available SSL assessment tools.
 
 ### Server assessment
 
-* [Cipherscan](https://github.com/jvehent/cipherscan)
+* [Cipherscan](https://github.com/jvehent/cipherscan) (cli-tool)
 * [Comodo SSL Analyzer](https://sslanalyzer.comodoca.com/)
 * [GlobalSign SSL Check](https://sslcheck.globalsign.com/en_US) implemented using the SSL Labs API. 
 * [OpenSSL](https://www.openssl.org) comes with a command-line tool (s_client) that can be used for assessment purposes. This tool requires a great deal of knowledge, but it is often the most reliable way to perform troubleshooting.
@@ -17,10 +17,10 @@ This page contains links to available SSL assessment tools.
 * [testssl.sh](http://testssl.sh) (cli-tool)
 * [TLSSLed](http://www.taddong.com/en/lab.html#TLSSLED)
 * [Raymii's SSL tester](https://tls.so/)
-* [cipherscan](https://github.com/jvehent/cipherscan) (cli-tool)
 * [DigiCert Certificate Checker](https://www.digicert.com/help/) (online checker)
 * [DigiCert Certificate Inspector](https://www.digicert.com/cert-inspector.htm) (local agent, GUI and CLI)
 * [DigiCert Certificate Utility](https://www.digicert.com/util/)
+* [tls-scan](https://github.com/prbinu/tls-scan) (cli-tool)
 
 ### Client assessment
 
@@ -30,3 +30,4 @@ This page contains links to available SSL assessment tools.
 * [Mike's Toolbox](https://www.mikestoolbox.net/)
 * [suche.org Client Test (incl TLSv1.3 Information)](https://suche.org/sslClientInfo)
 * [**SSL Labs Client Test**](https://www.ssllabs.com/ssltest/viewMyClient.html)
+* [Badssl Client Test](https://badssl.com/dashboard/)
