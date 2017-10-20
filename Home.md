@@ -2,6 +2,7 @@ This wiki is where we intend to keep various small and big bits of information r
 
 Key documents:
 * [[SSL Server Rating Guide|SSL Server Rating Guide]]
+* [[SSL and TLS Deployment Best Practices|SSL and TLS Deployment Best Practices]]
 
 Known problems:
 * [[CRIME|CRIME]]
