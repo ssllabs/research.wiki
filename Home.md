@@ -1,8 +1,11 @@
 This wiki is where we intend to keep various small and big bits of information relating to SSL/TLS, PKI, and similar topics. Contributions are welcome.
 
-Key documents:
+# Key Documents
+
 * [[SSL Server Rating Guide|SSL Server Rating Guide]]
 * [[SSL and TLS Deployment Best Practices|SSL and TLS Deployment Best Practices]]
+
+# Miscellaneous Pages
 
 Known problems:
 * [[CRIME|CRIME]]
