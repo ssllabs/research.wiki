@@ -2,8 +2,13 @@ This wiki is where we intend to keep various small and big bits of information r
 
 # Key Documents
 
+We keep our key documents here in this Wiki:
 * [[SSL Server Rating Guide|SSL Server Rating Guide]]
 * [[SSL and TLS Deployment Best Practices|SSL and TLS Deployment Best Practices]]
+
+Translations:
+* Руководство по оценочному анализу SSL серверов "https://github.com/ink-ru/research/wiki/Руководство по оценочному анализу SSL серверов"
+* Рекомендации по внедрению SSL и TLS "https://github.com/ink-ru/research/wiki/Рекомендации по внедрению SSL и TLS"
 
 # Miscellaneous Pages
 
