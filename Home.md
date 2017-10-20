@@ -1,5 +1,8 @@
 This wiki is where we intend to keep various small and big bits of information relating to SSL/TLS, PKI, and similar topics. Contributions are welcome.
 
+Key documents:
+* [[SSL Server Rating Guide|SSL Server Rating Guide]]
+
 Known problems:
 * [[CRIME|CRIME]]
 * [[BEAST|BEAST]]
