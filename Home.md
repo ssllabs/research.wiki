@@ -7,7 +7,7 @@ We keep our key documents here in this Wiki:
 * [[SSL and TLS Deployment Best Practices|SSL and TLS Deployment Best Practices]]
 
 Translations:
-* [Руководство по оценочному анализу SSL серверов](https://github.com/ink-ru/research/wiki/Руководство по оценочному анализу SSL серверов)
+* [Руководство по оценочному анализу SSL серверов](https://github.com/ink-ru/research/wiki/Руководство+по+оценочному+анализу+SSL+серверов)
 * [Рекомендации по внедрению SSL и TLS](https://github.com/ink-ru/research/wiki/Рекомендации по внедрению SSL и TLS)
 
 # Miscellaneous Pages
