@@ -234,6 +234,12 @@ In addition, we've taken the opportunity to remove the old configuration advice,
 * If vulnerable to the Ticketbleed (CVE-2016-9244), it will be given F.
 * WoSign/StartCom certificates distrusted, will get 'T' grade.
 
+### Changes in 2009l (1 March 2018)
+* If vulnerable to the Return Of Bleichenbacher's Oracle Threat (ROBOT), it will be given F.
+* Cap to B if Forward Secrecy is not supported.
+* Cap to B if Authenticated encryption (AEAD) ciphers not supported.
+* Symantec certificates issued before June 2016 are distrusted, will get 'T' grade.
+
 ## About SSL
 
 The Secure Sockets Layer (SSL) protocol is a standard for encrypted network communication. It was conceived at Netscape in 1994; version 2.0 was the first public release. SSL was later upgraded to 3.0, and, with further minor improvements, standardized under the name TLS (Transport Layer Security). TLS v1.2, the most recent version, is defined by RFC 5246.
