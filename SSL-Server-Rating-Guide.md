@@ -234,11 +234,12 @@ In addition, we've taken the opportunity to remove the old configuration advice,
 * If vulnerable to the Ticketbleed (CVE-2016-9244), it will be given F.
 * WoSign/StartCom certificates distrusted, will get 'T' grade.
 
-### Changes in 2009l (1 March 2018)
+### Changes in 2009p (1 March 2018 - 6 September 2018)
 * If vulnerable to the Return Of Bleichenbacher's Oracle Threat (ROBOT), it will be given F.
 * Cap to B if Forward Secrecy is not supported.
 * Cap to B if Authenticated encryption (AEAD) ciphers not supported.
 * Symantec certificates issued before June 2016 are distrusted, will get 'T' grade.
+* All remaining old Symantec PKI certificates will get 'T' grade
 
 ## About SSL
 
