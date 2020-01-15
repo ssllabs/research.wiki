@@ -1,4 +1,4 @@
-**Version 1.6-draft (31 March 2017)**
+**Version 1.6-draft (15 January 2020)**
 
 SSL/TLS is a deceptively simple technology. It is easy to deploy, and it just
 works--except when it does not. The main problem is that encryption is not
@@ -50,6 +50,8 @@ Even when you expect to use only one domain name, remember that you cannot contr
 
 Wildcard certificates have their uses, but avoid using them if it means exposing the underlying keys to a much larger group of people, and especially if doing so crosses team or department boundaries. In other words, the fewer people there are with access to the private keys, the better. Also be aware that certificate sharing creates a bond that can be abused to transfer vulnerabilities from one web site or server to all other sites and servers that use the same certificate (even when the underlying private keys are different).
 
+Make sure you add all the necessary domain names to Subject Alternative Name (SAN) since all the latest browsers do not check for Common Name for validation
+
 ### 1.4 Obtain Certificates from a Reliable CA
 
 Select a Certification Authority (CA) that is reliable and serious about its certificate business and security. Consider the following criteria when selecting your CA:
@@ -70,7 +72,16 @@ Select a Certification Authority (CA) that is reliable and serious about its cer
 
 ### 1.5 Use Strong Certificate Signature Algorithms
 
-Certificate security depends *(1)* on the strength of the private key that was used to sign the certificate and *(2)* the strength of the hashing function used in the signature. Until recently, most certificates relied on the SHA1 hashing function, which is now considered insecure. As a result, we're currently in transition to SHA256. As of January 2016, you shouldn't be able to get a SHA1 certificate from a public CA. The existing SHA1 certificates will continue to work (with warnings in some browsers), but only until the end of 2016.
+Certificate security depends *(1)* on the strength of the private key that was used to sign the certificate and *(2)* the strength of the hashing function used in the signature. Until recently, most certificates relied on the SHA1 hashing function, which is now considered insecure. As a result, we're currently in transition to SHA256. As of January 2016, you shouldn't be able to get a SHA1 certificate from a public CA. Leaf and intermediate certificates having SHA1 hashing signature are now considered insecure by browser.
+
+### 1.6 Use DNS CAA
+
+DNS CAA[8] is a standard that allows domain name owners to restrict which CAs can issue certificates for their domains. In September 2017, CA/Browser Forum mandated CAA support as part of its certificate issuance standard baseline requirements.
+With CAA in place, the attack surface for fraudulent certificates is reduced, effectively making sites more secure.
+If the CAs have automated process in place for issuance of certificates, then it should check for DNS CAA record as this would reduce the improper issuance of certificates.
+
+It is recommended to whitelist a CA by adding a CAA record for your certificate. Add CA's which you trust for issuing you a certificate.
+
 
 2 Configuration
 ---------------
@@ -79,27 +90,30 @@ With correct TLS server configuration, you ensure that your credentials are prop
 
 ### 2.1 Use Complete Certificate Chains
 
-In most deployments, the server certificate alone is insufficient; two or more certificates are needed to build a complete chain of trust. A common configuration problem occurs when deploying a server with a valid certificate, but without all the necessary intermediate certificates. To avoid this situation, simply use all the certificates provided to you by your CA.
+In most deployments, the server certificate alone is insufficient; two or more certificates are needed to build a complete chain of trust. A common configuration problem occurs when deploying a server with a valid certificate, but without all the necessary intermediate certificates. To avoid this situation, simply use all the certificates provided to you by your CA in the same sequence.
 
 An invalid certificate chain effectively renders the server certificate invalid and results in browser warnings. In practice, this problem is sometimes difficult to diagnose because some browsers can reconstruct incomplete chains and some can’t. All browsers tend to cache and reuse intermediate certificates.
 
 ### 2.2 Use Secure Protocols
 
-There are five protocols in the SSL/TLS family: SSL v2, SSL v3, TLS v1.0, TLS v1.1, and TLS v1.2:
+There are six protocols in the SSL/TLS family: SSL v2, SSL v3, TLS v1.0, TLS v1.1, TLS v1.2, and TLS v1.3:
 
 -   SSL v2 is insecure and must not be used. This protocol version is so bad that it can be used to attack RSA keys and sites with the same name even if they are on an entirely different servers (the DROWN attack).
 
--   SSL v3 is insecure when used with HTTP (the POODLE attack) and weak when used with other protocols. It’s also obsolete and shouldn’t be used.
+-   SSL v3 is insecure when used with HTTP (the SSLv3 POODLE attack) and weak when used with other protocols. It’s also obsolete and shouldn’t be used.
 
--   TLS v1.0 is also a legacy protocol that shouldn't be used, but it's typically still necessary in practice. Its major weakness (BEAST) has been mitigated in modern browsers, but other problems remain.
+-   TLS v1.0 and TLS v1.1 are legacy protocol that shouldn't be used, but it's typically still necessary in practice. Its major weakness (BEAST) has been mitigated in modern browsers, but other problems remain. TLS v1.0 has been deprecated by PCI DSS. Similarly, TLS v1.0 and TLS v1.1 has been deprecated in January 2020 by modern browsers. Check the SSL Labs blog [link](https://blog.qualys.com/ssllabs/2018/11/19/grade-change-for-tls-1-0-and-tls-1-1-protocols)
 
--   TLS v1.1 and v1.2 are both without known security issues, but only v1.2 provides modern cryptographic algorithms.
+-   TLS v1.2 and v1.3 are both without known security issues.
 
-TLS v1.2 should be your main protocol because it's the only version that offers modern authenticated encryption (also known as AEAD). If you don't support TLS v1.2 today, your security is lacking.
+TLS v1.2 or TLS v1.3 should be your main protocol because these version offers modern authenticated encryption (also known as AEAD). If you don't support TLS v1.2 or TLS v1.3 today, your security is lacking.
 
-In order to support older clients, you may need to continue to support TLS v1.0 and TLS v1.1 for now. However, you should plan to retire TLS v1.0 in the near future. For example, the PCI DSS standard will require all sites that accept credit card payments to remove support for TLS v1.0 by June 2018.
+In order to support older clients, you may need to continue to support TLS v1.0 and TLS v1.1 for now. However, you should plan to retire TLS v1.0 and TLS v1.1 in the near future. For example, the PCI DSS standard will require all sites that accept credit card payments to remove support for TLS v1.0 by June 2018. Similarly, modern browsers will remove the support for TLS v1.0 and TLS v1.1 by January 2020.
 
-Work is currently under way to design TLS v1.3, with the aims to remove all obsolete and insecure features and to make improvements that will keep our communication secure in the following decades.
+Benefits of using TLS v1.3:
+- Improved performance i.e improved latency
+- Improved security
+- Removed obsolete/insecure features like cipher suites, compression etc.
 
 ### 2.3 Use Secure Cipher Suites
 
@@ -115,11 +129,19 @@ There are several obsolete cryptographic primitives that *must* be avoided:
 
 -   Export cipher suites are insecure when negotiated in a connection, but they can also be used against a server that prefers stronger suites (the FREAK attack).
 
--   Suites with weak ciphers (typically of 40 and 56 bits) use encryption that can easily be broken.
+-   Suites with weak ciphers (112 bits or less) use encryption that can easily be broken are insecure.
 
 -   RC4 is insecure.
 
--   3DES is slow and weak.
+-   64-bit block cipher (3DES / DES / RC2 / IDEA) are weak.
+
+-   Cipher suites with RSA key exchange are weak i.e. TLS_RSA
+
+There are several cipher suites that *must* be preferred:
+
+-   AEAD (Authenticated Encryption with Associated Data) cipher suites – CHACHA20_POLY1305, GCM and CCM
+
+-   PFS (Perfect Forward Secrecy) ciphers – ECDHE_RSA, ECDHE_ECDSA, DHE_RSA, DHE_DSS, CECPQ1 and all TLS 1.3 ciphers
 
 Use the following suite configuration, designed for both RSA and ECDSA keys, as your starting point:
 
@@ -370,6 +392,28 @@ The following changes were made in this version:
 
 -   Added a brief discussion of DNSSEC and DANE to the Advanced section.
 
+### Version 1.6 (15 January 2020)
+
+The following changes were made in this version:
+
+-   Refreshed the entire document to keep up with the times.
+
+-   Added details to use SAN (Subject Alternative Names) since the Common Name is deprecated by latest browsers.
+
+-   SHA1 signature deprecation for leaf and intermediate certificate
+
+-   Added DNS CAA information, recommened the use of it.
+
+-   Added information about the extra download of missing intermediate certificate and the sequence of it.
+
+-   Recommended the use of TLS 1.3
+
+-   Recommended not to use the legacy protocol TLS v1.0 and TLS v1.1
+
+-   Improved the secure cipher suites section with more information and newly discovered weak/insecure cipher.
+
+-   Updated HSTS preload footnotes link.
+
 Acknowledgments
 ---------------
 
@@ -393,9 +437,10 @@ Qualys, Inc. (NASDAQ: QLYS) is a pioneer and leading provider of cloud-based sec
 
 [4] [Defending against the BREACH Attack](https://community.qualys.com/blogs/securitylabs/2013/08/07/defending-against-the-breach-attack) (Qualys Security Labs; 7 August 2013)
 
-[5] [HSTS Preload List](https://hstspreload.appspot.com/) (Google developers, retrieved 16 March 2016)
+[5] [HSTS Preload List](https://hstspreload.org/) (Google developers, retrieved 16 March 2016)
 
 [6] [SSL Labs](https://www.ssllabs.com) (retrieved 16 March 2016)
 
 [7] [RFC 7469: Public Key Pinning Extension for HTTP](https://datatracker.ietf.org/doc/rfc7469/) (Evans et al, April 2015)
 
+[8] [RFC 6844: DNS CAA](https://tools.ietf.org/html/rfc6844) (Evans et al, January 2013)
