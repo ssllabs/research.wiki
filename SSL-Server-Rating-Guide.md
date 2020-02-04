@@ -1,4 +1,4 @@
-**Version 2009q (30 May 2019)**
+**Version 2009q (31 January 2020)**
 
 The Secure Sockets Layer (SSL) protocol is a standard for encrypted network communication. We feel that there is surprisingly little attention paid to how SSL is configured, given its widespread usage. SSL is relatively easy to use, but it does have its traps. This guide aims to establish a straightforward assessment methodology, allowing administrators to assess SSL server configuration confidently without the need to become SSL experts.
 
@@ -241,11 +241,13 @@ In addition, we've taken the opportunity to remove the old configuration advice,
 * Symantec certificates issued before June 2016 are distrusted, will get 'T' grade.
 * All remaining old Symantec PKI certificates will get 'T' grade
 
-### Changes in 2009q (30 May 2019)
+### Changes in 2009q (31 January 2020)
 * If vulnerable to the Zombie POODLE, it will be given F.
 * If vulnerable to the GOLDENDOODLE, it will be given F.
 * If vulnerable to the Zero Length Padding Oracle (CVE-2019-1559), it will be given F.
 * If vulnerable to the Sleeping POODLE, it will be given F.
+* If the server supports TLS 1.0 or TLS 1.1 then grade will be capped to B.
+
 
 ## About SSL
 
