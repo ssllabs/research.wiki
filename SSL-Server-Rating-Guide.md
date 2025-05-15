@@ -1,4 +1,4 @@
-**Version 2009q (31 January 2020)**
+**Version 2009r (16 May 2025)**
 
 The Secure Sockets Layer (SSL) protocol is a standard for encrypted network communication. We feel that there is surprisingly little attention paid to how SSL is configured, given its widespread usage. SSL is relatively easy to use, but it does have its traps. This guide aims to establish a straightforward assessment methodology, allowing administrators to assess SSL server configuration confidently without the need to become SSL experts.
 
@@ -99,6 +99,7 @@ First, we look at the protocols supported by an SSL server. For example, both SS
 |TLS 1.0	 |90%  |
 |TLS 1.1	 |95%  |
 |TLS 1.2 |100% |
+|TLS 1.3|100% |
 
 ### Key Exchange
 
@@ -190,7 +191,7 @@ In addition, we've taken the opportunity to remove the old configuration advice,
 
 ### Changes in 2009h (30 October 2014)
 
- * Don’t award A+ to servers that don’t support TLS_FALLBACK_SCSV.
+ * ~Don’t award A+ to servers that don’t support TLS_FALLBACK_SCSV.~
  * Cap to B if SSL 3 is supported.
 
 ### Changes in 2009i (8 December 2014)
@@ -247,6 +248,11 @@ In addition, we've taken the opportunity to remove the old configuration advice,
 * If vulnerable to the Zero Length Padding Oracle (CVE-2019-1559), it will be given F.
 * If vulnerable to the Sleeping POODLE, it will be given F.
 * If the server supports TLS 1.0 or TLS 1.1 then grade will be capped to B.
+
+### Changes in 2009r (16 May 2025)
+* TLS_FALLBACK_SCSV is no longer considered for any grading. Earlier in 2009h, a warning was given for not supporting TLS_FALLBACK_SCSV.
+* If TLS 1.3 is not supported, a warning is given and the minimum grade and protocol grade are capped at A-.
+* HSTS disabled or invalid receives a warning. Grade is set to A-.
 
 
 ## About SSL
